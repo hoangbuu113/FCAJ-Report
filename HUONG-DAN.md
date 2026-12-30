@@ -8,7 +8,7 @@ Bản duyệt gồm báo cáo VI/EN, nhật ký theo ngày và minh chứng đ�
 |---|---|
 | Trang bìa | Đã bổ sung đơn vị AWS First Cloud AI Journey (FCAJ) và vị trí Frontend Developer. |
 | Worklog | Đã xác nhận nội dung sáu buổi đã rà. Tuần 12 ghi lịch đã đăng ký ngày 30/12 để rà soát và nộp báo cáo. |
-| Sự kiện | Đã có nội dung và địa điểm tầng 26 Bitexco cho hai buổi 12/12 và 19/12. Ảnh check-in có trong hồ sơ nộp. |
+| Sự kiện | Hai buổi 12/12 và 19/12 ở tầng 26 Bitexco đều có ảnh check-in trong mục Sự kiện của cả hai ngôn ngữ. |
 | Blog | Cả ba bài trong AWS Study Group VN có link, ngày đăng 26/12/2026 và ảnh chụp bài gốc trong mục Blog của bản Việt và bản Anh. |
 | Tự đánh giá và góp ý | Đã hoàn thành tám tiêu chí kèm minh chứng, mức hài lòng 10/10 và góp ý về mẫu biên bản kiểm thử và ảnh Console. |
 | Workshop | Hai ngôn ngữ có 11 chương. Đã có ảnh cho 20 mục trong danh sách. Dự toán Phase 0 có bản xuất AWS Calculator. Mục 5.9 ghi nhận stack QA ở trạng thái DELETE_COMPLETE. Nhóm sẽ thống nhất thời điểm dọn production sau khi chấm. Sơ đồ nộp cần nhóm xác nhận. |

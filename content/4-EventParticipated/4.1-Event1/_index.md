@@ -8,6 +8,10 @@ pre: " <b> 4.1. </b> "
 
 On **12 December 2026**, I attended the **Cloud Mastery × FCAJ** CloudOps workshop on **floor 26 at Bitexco**. FPT University and First Cloud AI Journey (FCAJ) collaborated on the event.
 
+### Check-in photo
+
+![Check-in photo from Cloud Mastery × FCAJ at Bitexco on 12 December 2026](/images/4-Event/event-2026-12-12.jpg)
+
 ### Workshop sessions
 
 - **Safer releases** · Duy Khánh discussed earlier security checks and introduced Rolling, Blue/Green and Canary deployments.

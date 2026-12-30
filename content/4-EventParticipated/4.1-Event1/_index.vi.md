@@ -8,6 +8,10 @@ pre: " <b> 4.1. </b> "
 
 Ngày **12/12/2026**, mình tham dự workshop **Cloud Mastery × FCAJ** về CloudOps tại **tầng 26, Bitexco**. Chương trình do Đại học FPT phối hợp cùng First Cloud AI Journey (FCAJ).
 
+### Ảnh check-in
+
+![Ảnh check-in buổi Cloud Mastery × FCAJ ngày 12/12/2026 tại Bitexco](/images/4-Event/event-2026-12-12.jpg)
+
 ### Nội dung buổi workshop
 
 - **Phát hành an toàn** · Duy Khánh chia sẻ cách đưa kiểm tra bảo mật vào sớm và trình bày các phương án triển khai Rolling, Blue/Green và Canary.
