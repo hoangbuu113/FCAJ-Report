@@ -1,6 +1,6 @@
 # Báo cáo thực tập FCAJ của Lâm Hoàng Bửu
 
-[Đọc bản tiếng Việt trên AWS](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/vi/index.html) · [Bản tiếng Anh](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/en/index.html) · [Dashboard chất lượng không khí](https://d24mmvmp0on6hb.cloudfront.net/) · [Xem video demo không tiếng trên Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)
+[Báo cáo tiếng Việt](https://hoangbuu113.github.io/FCAJ-Report/vi/) · [Bản tiếng Anh](https://hoangbuu113.github.io/FCAJ-Report/en/) · [Dashboard chất lượng không khí](https://d24mmvmp0on6hb.cloudfront.net/) · [Xem video demo không tiếng trên Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)
 
 Bản review chứa nội dung song ngữ, nhật ký 12 tuần, ba bài viết đã đăng, hai buổi sự kiện, Workshop và phần tự đánh giá. Mã sinh viên, số điện thoại và ảnh cá nhân lưu trong hồ sơ nộp.
 

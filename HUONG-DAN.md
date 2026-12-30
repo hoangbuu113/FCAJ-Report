@@ -26,4 +26,4 @@ hugo server --bind 127.0.0.1 --port 5332 --baseURL http://127.0.0.1:5332/FCAJ-Re
 - [Tiếng Việt](http://127.0.0.1:5332/FCAJ-Report/vi/)
 - [English](http://127.0.0.1:5332/FCAJ-Report/en/)
 
-`config.toml` dùng địa chỉ CloudFront của báo cáo. Lệnh trên đặt địa chỉ xem thử cục bộ cho phiên Hugo.
+`config.toml` dùng địa chỉ GitHub Pages của báo cáo. Khi cập nhật nhánh `main`, GitHub Actions build hai bản ngôn ngữ bằng Hugo rồi xuất bản lên Pages. Lệnh trên đặt địa chỉ xem thử cục bộ cho phiên Hugo.
