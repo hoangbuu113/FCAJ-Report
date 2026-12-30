@@ -9,12 +9,12 @@ permissions:
   contents: read
 
 concurrency:
-  group: github-pages
+  group: fcaj-report-pages
   cancel-in-progress: false
 
 jobs:
   build:
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-slim
     permissions:
       contents: read
       pages: read
@@ -51,7 +51,7 @@ jobs:
 
   deploy:
     needs: build
-    runs-on: ubuntu-22.04
+    runs-on: ubuntu-slim
     permissions:
       pages: write
       id-token: write
