@@ -26,4 +26,4 @@ hugo server --bind 127.0.0.1 --port 5332 --baseURL http://127.0.0.1:5332/FCAJ-Re
 - [Tiếng Việt](http://127.0.0.1:5332/FCAJ-Report/vi/)
 - [English](http://127.0.0.1:5332/FCAJ-Report/en/)
 
-`config.toml` dùng địa chỉ GitHub Pages của báo cáo. Khi cập nhật nhánh `main`, GitHub Actions build hai bản ngôn ngữ bằng Hugo rồi xuất bản lên Pages. Lệnh trên đặt địa chỉ xem thử cục bộ cho phiên Hugo.
+`config.toml` dùng địa chỉ GitHub Pages của báo cáo. Mã nguồn nằm trên nhánh `main`. Khi cập nhật báo cáo, build bằng Hugo 0.134.3 và đưa nội dung thư mục `public/` cùng tệp `.nojekyll` lên thư mục gốc của nhánh `gh-pages`. GitHub dùng workflow `pages build and deployment` để xuất bản nhánh này. Lệnh `hugo server` ở trên dùng để xem thử cục bộ.
