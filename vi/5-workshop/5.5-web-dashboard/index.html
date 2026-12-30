@@ -1,0 +1,1730 @@
+<!DOCTYPE html>
+<html lang="vi" class="js csstransforms3d">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="generator" content="Hugo 0.134.3">
+    <meta
+  name="description"
+  content="FCAJ internship report - Vietnam Air Quality Pipeline on AWS"
+/>
+<meta name="author" content="hoangbuu113" />
+
+    <link rel="icon" href="https://hoangbuu113.github.io/FCAJ-Report/images/favicon.png" type="image/png">
+
+    <title>Dashboard công khai qua CloudFront :: Báo cáo thực tập</title>
+
+    
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798655669" rel="stylesheet">
+    
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798655669" rel="stylesheet">
+    
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798655669" rel="stylesheet">
+
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798655669"></script>
+
+    <style>
+      :root #header + #content > #left > #rlblock_left{
+          display:none !important;
+      }
+      
+    </style>
+    <meta name="robots" content="noindex, nofollow">
+
+  </head>
+  <body class="" data-url="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.5-web-dashboard/">
+    <nav
+  id="sidebar"
+  class="showVisitedLinks"
+>
+   
+  <div id="header-wrapper">
+    <div id="header"><a id="logo" href="https://hoangbuu113.github.io/FCAJ-Report/">
+
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 30" width="30%"><defs><style>.cls-1{fill:#fff;}.cls-2{fill:#fff;fill-rule:evenodd;}</style></defs><title>AWS-Logo_White-Color</title><path class="cls-1" d="M14.09,10.85a4.7,4.7,0,0,0,.19,1.48,7.73,7.73,0,0,0,.54,1.19.77.77,0,0,1,.12.38.64.64,0,0,1-.32.49l-1,.7a.83.83,0,0,1-.44.15.69.69,0,0,1-.49-.23,3.8,3.8,0,0,1-.6-.77q-.25-.42-.51-1a6.14,6.14,0,0,1-4.89,2.3,4.54,4.54,0,0,1-3.32-1.19,4.27,4.27,0,0,1-1.22-3.2A4.28,4.28,0,0,1,3.61,7.75,6.06,6.06,0,0,1,7.69,6.46a12.47,12.47,0,0,1,1.76.13q.92.13,1.91.36V5.73a3.65,3.65,0,0,0-.79-2.66A3.81,3.81,0,0,0,7.86,2.3a7.71,7.71,0,0,0-1.79.22,12.78,12.78,0,0,0-1.79.57,4.55,4.55,0,0,1-.58.22l-.26,0q-.35,0-.35-.52V2a1.09,1.09,0,0,1,.12-.58,1.2,1.2,0,0,1,.47-.35A10.88,10.88,0,0,1,5.77.32,10.19,10.19,0,0,1,8.36,0a6,6,0,0,1,4.35,1.35,5.49,5.49,0,0,1,1.38,4.09ZM7.34,13.38a5.36,5.36,0,0,0,1.72-.31A3.63,3.63,0,0,0,10.63,12,2.62,2.62,0,0,0,11.19,11a5.63,5.63,0,0,0,.16-1.44v-.7a14.35,14.35,0,0,0-1.53-.28,12.37,12.37,0,0,0-1.56-.1,3.84,3.84,0,0,0-2.47.67A2.34,2.34,0,0,0,5,11a2.35,2.35,0,0,0,.61,1.76A2.4,2.4,0,0,0,7.34,13.38Zm13.35,1.8a1,1,0,0,1-.64-.16,1.3,1.3,0,0,1-.35-.65L15.81,1.51a3,3,0,0,1-.15-.67.36.36,0,0,1,.41-.41H17.7a1,1,0,0,1,.65.16,1.4,1.4,0,0,1,.33.65l2.79,11,2.59-11A1.17,1.17,0,0,1,24.39.6a1.1,1.1,0,0,1,.67-.16H26.4a1.1,1.1,0,0,1,.67.16,1.17,1.17,0,0,1,.32.65L30,12.39,32.88,1.25A1.39,1.39,0,0,1,33.22.6a1,1,0,0,1,.65-.16h1.54a.36.36,0,0,1,.41.41,1.36,1.36,0,0,1,0,.26,3.64,3.64,0,0,1-.12.41l-4,12.86a1.3,1.3,0,0,1-.35.65,1,1,0,0,1-.64.16H29.25a1,1,0,0,1-.67-.17,1.26,1.26,0,0,1-.32-.67L25.67,3.64,23.11,14.34a1.26,1.26,0,0,1-.32.67,1,1,0,0,1-.67.17Zm21.36.44a11.28,11.28,0,0,1-2.56-.29,7.44,7.44,0,0,1-1.92-.67,1,1,0,0,1-.61-.93v-.84q0-.52.38-.52a.9.9,0,0,1,.31.06l.42.17a8.77,8.77,0,0,0,1.83.58,9.78,9.78,0,0,0,2,.2,4.48,4.48,0,0,0,2.43-.55,1.76,1.76,0,0,0,.86-1.57,1.61,1.61,0,0,0-.45-1.16A4.29,4.29,0,0,0,43,9.22l-2.41-.76A5.15,5.15,0,0,1,38,6.78a3.94,3.94,0,0,1-.83-2.41,3.7,3.7,0,0,1,.45-1.85,4.47,4.47,0,0,1,1.19-1.37A5.27,5.27,0,0,1,40.51.29,7.4,7.4,0,0,1,42.6,0a8.87,8.87,0,0,1,1.12.07q.57.07,1.08.19t.95.26a4.27,4.27,0,0,1,.7.29,1.59,1.59,0,0,1,.49.41.94.94,0,0,1,.15.55v.79q0,.52-.38.52a1.76,1.76,0,0,1-.64-.2,7.74,7.74,0,0,0-3.2-.64,4.37,4.37,0,0,0-2.21.47,1.6,1.6,0,0,0-.79,1.48,1.58,1.58,0,0,0,.49,1.18,4.94,4.94,0,0,0,1.83.92L44.55,7a5.08,5.08,0,0,1,2.57,1.6A3.76,3.76,0,0,1,47.9,11a4.21,4.21,0,0,1-.44,1.93,4.4,4.4,0,0,1-1.21,1.47,5.43,5.43,0,0,1-1.85.93A8.25,8.25,0,0,1,42.05,15.62Z"></path><path class="cls-2" d="M45.19,23.81C39.72,27.85,31.78,30,25,30A36.64,36.64,0,0,1,.22,20.57c-.51-.46-.06-1.09.56-.74A49.78,49.78,0,0,0,25.53,26.4,49.23,49.23,0,0,0,44.4,22.53C45.32,22.14,46.1,23.14,45.19,23.81Z"></path><path class="cls-2" d="M47.47,21.21c-.7-.9-4.63-.42-6.39-.21-.53.06-.62-.4-.14-.74,3.13-2.2,8.27-1.57,8.86-.83s-.16,5.89-3.09,8.35c-.45.38-.88.18-.68-.32C46.69,25.8,48.17,22.11,47.47,21.21Z"></path></svg>
+
+</a>
+</div>
+     <div class="searchbox">
+    <label for="search-by"><i class="fas fa-search"></i></label>
+    <input data-search-input id="search-by" type="search" placeholder="Search...">
+    <span data-search-clear=""><i class="fas fa-times"></i></span>
+</div>
+
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798655669"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798655669"></script>
+<script type="text/javascript">
+    
+        var baseurl = "https:\/\/hoangbuu113.github.io\/FCAJ-Report\/\/vi";
+    
+</script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798655669"></script>
+ 
+  </div>
+
+  <div class="highlightable">
+    <ul class="topics">
+               
+<li
+  data-nav-id="/vi/1-worklog/"
+  title="Nhật ký công việc"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/">
+     <b> 1. </b> Nhật ký công việc 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/1-worklog/1.1-week1/"
+  title="Tuần 1 · Luồng dữ liệu theo giờ"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.1-week1/">
+     <b> 1.1. </b> Tuần 1 · Luồng dữ liệu theo giờ 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.2-week2/"
+  title="Tuần 2 · Phân quyền cho tác vụ theo lịch"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.2-week2/">
+     <b> 1.2. </b> Tuần 2 · Phân quyền cho tác vụ theo lịch 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.3-week3/"
+  title="Tuần 3 · Dự toán từ số lượt chạy"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.3-week3/">
+     <b> 1.3. </b> Tuần 3 · Dự toán từ số lượt chạy 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.4-week4/"
+  title="Tuần 4 · Kiểm tra tính đầy đủ với Athena"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.4-week4/">
+     <b> 1.4. </b> Tuần 4 · Kiểm tra tính đầy đủ với Athena 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.5-week5/"
+  title="Tuần 5 · Tổ chức dữ liệu ngày và chạy lại"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.5-week5/">
+     <b> 1.5. </b> Tuần 5 · Tổ chức dữ liệu ngày và chạy lại 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.6-week6/"
+  title="Tuần 6 · Theo dõi lượt chạy và tuổi dữ liệu"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.6-week6/">
+     <b> 1.6. </b> Tuần 6 · Theo dõi lượt chạy và tuổi dữ liệu 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.7-week7/"
+  title="Tuần 7 · Kiểm tra dữ liệu cũ trên dashboard"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.7-week7/">
+     <b> 1.7. </b> Tuần 7 · Kiểm tra dữ liệu cũ trên dashboard 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.8-week8/"
+  title="Tuần 8 · Chuẩn bị và bàn giao Phase 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.8-week8/">
+     <b> 1.8. </b> Tuần 8 · Chuẩn bị và bàn giao Phase 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.9-week9/"
+  title="Tuần 9 · Mở rộng lên 34 điểm"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.9-week9/">
+     <b> 1.9. </b> Tuần 9 · Mở rộng lên 34 điểm 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.10-week10/"
+  title="Tuần 10 · Triển khai Sydney và kiểm thử cảnh báo"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.10-week10/">
+     <b> 1.10. </b> Tuần 10 · Triển khai Sydney và kiểm thử cảnh báo 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.11-week11/"
+  title="Tuần 11 · Tối ưu web và bàn giao báo cáo"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.11-week11/">
+     <b> 1.11. </b> Tuần 11 · Tối ưu web và bàn giao báo cáo 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/1-worklog/1.12-week12/"
+  title="Tuần 12 · Rà soát và nộp báo cáo"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/1.12-week12/">
+     <b> 1.12. </b> Tuần 12 · Rà soát và nộp báo cáo 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/2-proposal/"
+  title="Bản đề xuất"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/2-proposal/">
+     <b> 2. </b> Bản đề xuất 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/vi/3-blogsposted/"
+  title="Blog"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/3-blogsposted/">
+     <b> 3. </b> Blog 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/3-blogsposted/3.1-blog1/"
+  title="Blog 1"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/3-blogsposted/3.1-blog1/">
+     <b> 3.1. </b> Blog 1 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/3-blogsposted/3.2-cloudfront-s3/"
+  title="Blog 2"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/3-blogsposted/3.2-cloudfront-s3/">
+     <b> 3.2. </b> Blog 2 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/3-blogsposted/3.3-athena-partition/"
+  title="Blog 3"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/3-blogsposted/3.3-athena-partition/">
+     <b> 3.3. </b> Blog 3 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/4-eventparticipated/"
+  title="Các sự kiện đã tham gia"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/4-eventparticipated/">
+     <b> 4. </b> Các sự kiện đã tham gia 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/4-eventparticipated/4.1-event1/"
+  title="Cloud Mastery × FCAJ — CloudOps"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/4-eventparticipated/4.1-event1/">
+     <b> 4.1. </b> Cloud Mastery × FCAJ — CloudOps 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/4-eventparticipated/4.2-event2/"
+  title="Ứng dụng AI và viết prompt"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/4-eventparticipated/4.2-event2/">
+     <b> 4.2. </b> Ứng dụng AI và viết prompt 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/5-workshop/"
+  title="Workshop"
+  class="dd-item 
+        parent
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/">
+     <b> 5. </b> Workshop 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+  <ul>
+          
+            
+<li
+  data-nav-id="/vi/5-workshop/5.1-overview/"
+  title="Tổng quan và kiến trúc"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.1-overview/">
+     <b> 5.1. </b> Tổng quan và kiến trúc 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.2-prerequisite/"
+  title="Chuẩn bị môi trường"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.2-prerequisite/">
+     <b> 5.2. </b> Chuẩn bị môi trường 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.3-deploy-stack/"
+  title="Triển khai hạ tầng bằng AWS SAM"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.3-deploy-stack/">
+     <b> 5.3. </b> Triển khai hạ tầng bằng AWS SAM 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.4-ingest-and-backfill/"
+  title="Thu thập và nạp dữ liệu lịch sử"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.4-ingest-and-backfill/">
+     <b> 5.4. </b> Thu thập và nạp dữ liệu lịch sử 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.5-web-dashboard/"
+  title="Dashboard công khai qua CloudFront"
+  class="dd-item 
+        
+        active
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.5-web-dashboard/">
+     <b> 5.5. </b> Dashboard công khai qua CloudFront 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.6-athena/"
+  title="Phân tích bằng Athena"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.6-athena/">
+     <b> 5.6. </b> Phân tích bằng Athena 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.7-monitoring/"
+  title="Giám sát và bài học từ alarm Heartbeat"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.7-monitoring/">
+     <b> 5.7. </b> Giám sát và bài học từ alarm Heartbeat 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.8-testing-cost-security/"
+  title="Kiểm thử, chi phí và bảo mật"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.8-testing-cost-security/">
+     <b> 5.8. </b> Kiểm thử, chi phí và bảo mật 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.9-cleanup/"
+  title="Dọn dẹp và kết luận"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.9-cleanup/">
+     <b> 5.9. </b> Dọn dẹp và kết luận 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.10-demo/"
+  title="Demo"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.10-demo/">
+     <b> 5.10. </b> Demo 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+            
+<li
+  data-nav-id="/vi/5-workshop/5.11-troubleshooting/"
+  title="Sự cố và cách xử lý"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.11-troubleshooting/">
+     <b> 5.11. </b> Sự cố và cách xử lý 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+     
+  </ul>
+  
+</li>
+           
+<li
+  data-nav-id="/vi/6-self-evaluation/"
+  title="Tự đánh giá"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/6-self-evaluation/">
+     <b> 6. </b> Tự đánh giá 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+           
+<li
+  data-nav-id="/vi/7-feedback/"
+  title="Chia sẻ, đóng góp ý kiến"
+  class="dd-item 
+        
+        
+        
+        "
+>
+  <a href="https://hoangbuu113.github.io/FCAJ-Report/vi/7-feedback/">
+     <b> 7. </b> Chia sẻ, đóng góp ý kiến 
+    <i class="fas fa-check read-icon"></i>
+    
+  </a>
+   
+</li>
+    
+    </ul>
+
+     
+    <section id="shortcuts">
+      <h3>
+        More
+      </h3>
+      <ul>
+        
+        <li>
+          <a class="padding" href="http://awsstudygroup.com"
+            ><i class='fab fa-aws'></i> AWS Study Group - Blog</a
+          >
+        </li>
+        
+        <li>
+          <a class="padding" href="https://www.facebook.com/groups/awsstudygroupfcj"
+            ><i class='fab fa-facebook'></i> AWS Study Group - Nhóm FB</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+     
+    <section id="prefooter">
+      <hr />
+      <ul>
+        
+        <li>
+          <a class="padding">
+            <i class="fas fa-language fa-fw"></i>
+            <div class="select-style">
+              <select id="select-language" onchange="location = this.value;">
+                       
+                <option
+                  id="en"
+                  value="https://hoangbuu113.github.io/FCAJ-Report/en/5-workshop/5.5-web-dashboard/"
+                >
+                  English
+                </option>
+                            
+                <option
+                  id="vi"
+                  value="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.5-web-dashboard/"
+                  selected
+                >
+                  Tiếng Việt
+                </option>
+                   
+              </select>
+              <svg
+                version="1.1"
+                id="Capa_1"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                x="0px"
+                y="0px"
+                width="255px"
+                height="255px"
+                viewBox="0 0 255 255"
+                style="enable-background: new 0 0 255 255"
+                xml:space="preserve"
+              >
+                <g>
+                  <g id="arrow-drop-down">
+                    <polygon points="0,63.75 127.5,191.25 255,63.75 		" />
+                  </g>
+                </g>
+              </svg>
+            </div>
+          </a>
+        </li>
+         
+        <li>
+          <a class="padding" href="#" data-clear-history-toggle=""
+            ><i class="fas fa-history fa-fw"></i> Clear History</a
+          >
+        </li>
+        
+      </ul>
+    </section>
+    
+    <section id="footer"><left>
+    <br>
+    <br>
+    <b> Last Updated </b> <br>
+    <i>
+        <font color=orange>31-12-2026</font>
+    </i>
+</left>
+<left>
+    <br>
+    <br>
+    <b> Team </b> <br>
+    <i>
+        <a href="https://www.facebook.com/groups/660548818043427" style="color:orange">First Cloud AI Journey</a>
+    </i>
+</left>
+
+<script async defer src="https://buttons.github.io/buttons.js"></script></section>
+  </div>
+</nav>
+
+
+
+
+        <section id="body">
+        <div id="overlay"></div>
+        <div class="padding highlightable">
+              
+              <div>
+                <div id="top-bar">
+                
+                
+                <div id="breadcrumbs" itemscope="" itemtype="http://data-vocabulary.org/Breadcrumb">
+                    <span id="sidebar-toggle-span">
+                        <a href="#" id="sidebar-toggle" data-sidebar-toggle="">
+                          <i class="fas fa-bars"></i>
+                        </a>
+                    </span>
+                  
+                  <span id="toc-menu"><i class="fas fa-list-alt"></i></span>
+                  
+                  <span class="links">
+                 
+                 
+                    
+          
+          
+            
+            
+          
+          
+            
+            
+          
+          
+            <a href='https://hoangbuu113.github.io/FCAJ-Report/vi/'>Báo cáo thực tập</a> > <a href='https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/'>Workshop</a> > Dashboard công khai qua CloudFront
+          
+        
+          
+        
+          
+        
+                 
+                  </span>
+                </div>
+                
+                    <div class="progress">
+  <div class="wrapper"><nav id="TableOfContents">
+  <ul>
+    <li>
+      <ul>
+        <li></li>
+      </ul>
+    </li>
+  </ul>
+</nav></div>
+</div>
+
+                
+              </div>
+            </div>
+            
+        <div id="head-tags">
+        
+        </div>
+        
+        <div id="body-inner">
+          
+            <h1>
+              
+              Dashboard công khai qua CloudFront
+            </h1>
+          
+
+        
+
+
+
+	<p>Bạn cùng nhóm phụ trách thiết kế giao diện Sky. Mình góp ý về thanh điều hướng và cảnh báo dữ liệu cũ, đề nghị tối ưu tốc độ mở trang và duyệt bản cập nhật CloudFront.</p>
+<h4 id="ràng-buộc-thiết-kế">Ràng buộc thiết kế</h4>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Ràng buộc</th>
+          <th style="text-align: left">Hệ quả cho giao diện</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Không có API, chỉ có một tệp <code>dashboard.json</code></td>
+          <td style="text-align: left">Mọi thứ (bản đồ, bảng xếp hạng, biểu đồ) dựng ở trình duyệt từ một lần tải</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">CloudFront gắn CSP <code>default-src 'self'</code></td>
+          <td style="text-align: left">Không dùng CDN, Google Fonts hay script ngoài. Chart.js và font (Be Vietnam Pro, Bricolage Grotesque) được tự host trong <code>assets/</code></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Người xem chủ yếu dùng điện thoại</td>
+          <td style="text-align: left">Thiết kế từ khổ 375 px trở lên. Danh sách 34 tỉnh thay cho bảng nhiều cột</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Dữ liệu là mô hình, có thể cũ</td>
+          <td style="text-align: left">Luôn hiện &ldquo;Cập nhật lúc …&rdquo;. Quá 2 giờ thì hiện cảnh báo dữ liệu cũ</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Người xem cả Việt lẫn nước ngoài</td>
+          <td style="text-align: left">Chuyển Việt/Anh ngay trên trang, lưu lựa chọn trong <code>localStorage</code></td>
+      </tr>
+  </tbody>
+</table>
+<h4 id="giao-diện-sky">Giao diện &ldquo;Sky&rdquo;</h4>
+<p>Xem trực tiếp: <a href="https://d24mmvmp0on6hb.cloudfront.net/">https://d24mmvmp0on6hb.cloudfront.net/</a></p>
+<p><img alt="Dashboard trên CloudFront" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png"></p>
+<p>Nhóm làm hai vòng thiết kế. Vòng đầu (04/12) dùng các thẻ số liệu có viền. Trang trông giống nhiều dashboard mẫu và chưa làm nổi bật mức AQI, nên làm lại. Vòng hai (08/12) là giao diện <strong>Sky</strong>:</p>
+<ul>
+<li><strong>Phần đầu trang là bầu trời đêm</strong>. Màu nền đổi theo mức AQI của tỉnh đang chọn (xanh → vàng → cam → đỏ → tím), nên nhìn lướt cũng biết không khí đang tốt hay xấu.</li>
+<li><strong>Thanh phân bố toàn quốc</strong>: một thanh ngang cho biết bao nhiêu tỉnh đang ở từng mức AQI.</li>
+<li><strong>Bảng xếp hạng 34 tỉnh</strong> sắp theo AQI. Chọn một tỉnh sẽ cập nhật cả trang, và địa chỉ trang có thêm <code>?location=</code> để chia sẻ đúng tỉnh đó.</li>
+<li><strong>Bản đồ Việt Nam</strong> vẽ bằng SVG, có <strong>quần đảo Hoàng Sa và Trường Sa</strong> với nhãn song ngữ.</li>
+<li><strong>Biểu đồ</strong> xu hướng theo giờ (24 giờ, 3 ngày, 7 ngày) và giờ PM2.5 trung bình cao nhất trong ngày.</li>
+<li>Hiệu ứng xuất hiện khi cuộn trang. Toàn bộ hiệu ứng tắt khi hệ điều hành bật <code>prefers-reduced-motion</code>.</li>
+</ul>
+<p>Màu và chữ của từng mức AQI theo thang US EPA. Hàm phân loại có unit test ở các mức biên 50/51, 100/101, 150/151 (ca kiểm thử T17).</p>
+<h4 id="các-trạng-thái-mà-trang-phải-xử-lý">Các trạng thái mà trang phải xử lý</h4>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Tình huống</th>
+          <th style="text-align: left">Trang hiển thị</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Đang tải</td>
+          <td style="text-align: left">Dòng trạng thái &ldquo;Đang tải&rdquo;, các số liệu chưa hiện</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Một tỉnh bị lỗi ở lượt gần nhất</td>
+          <td style="text-align: left">Tỉnh đó đánh dấu &ldquo;cũ&rdquo;, các tỉnh khác bình thường</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Toàn bộ dữ liệu quá 2 giờ</td>
+          <td style="text-align: left">Dải cảnh báo dữ liệu cũ kèm phần <strong>Xem thêm</strong> giải thích lý do</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">JSON lỗi, rỗng hoặc mất mạng</td>
+          <td style="text-align: left">Thông báo lỗi và nút <strong>Thử lại</strong>, trang không vỡ</td>
+      </tr>
+  </tbody>
+</table>
+<p>Các trạng thái này được kiểm tra trong ca T18 và T19 (trang 5.8).</p>
+<h4 id="đưa-lên-cloudfront-và-chuyện-cache">Đưa lên CloudFront và chuyện cache</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>node scripts/deploy-web.mjs
+</span></span></code></pre></div><p>Tên tệp JS/CSS không có mã phiên bản. Vì vậy HTML, CSS và JS cần được làm mới cùng lúc, nếu không trình duyệt có thể ghép HTML mới với JS cũ. Script đặt:</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Loại tệp</th>
+          <th style="text-align: left"><code>Cache-Control</code></th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left"><code>.html</code>, <code>.css</code>, <code>.js</code></td>
+          <td style="text-align: left"><code>public, max-age=60</code></td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Font, ảnh</td>
+          <td style="text-align: left"><code>public, max-age=86400</code></td>
+      </tr>
+      <tr>
+          <td style="text-align: left"><code>data/dashboard.json</code> (Lambda ghi)</td>
+          <td style="text-align: left"><code>public, max-age=300</code></td>
+      </tr>
+  </tbody>
+</table>
+<p>Sau khi upload, script invalidate <code>/</code>, <code>/index.html</code>, <code>/about.html</code> và <code>/assets/*</code>.</p>
+
+<div
+  class="notices info"
+  
+>
+  <p><strong>Bài học.</strong> Bản đầu để mọi tệp cache 24 giờ. Khi nhóm sửa lỗi nút Back/Forward của trình duyệt, người xem vẫn nhận <code>app.js</code> cũ cho đến khi invalidate. Nhóm rút thời gian cache của HTML/CSS/JS xuống 60 giây. Bản tối ưu hiển thị AQI trước và chỉ tải biểu đồ khi cuộn tới. Biên bản ngày 24/12 ghi nhận bản này chạy trên production.</p>
+
+</div>
+
+<h4 id="hiệu-năng-sau-tối-ưu">Hiệu năng sau tối ưu</h4>
+<p>Kết quả ngày 23/12/2026 dùng Lighthouse 12.8 ở chế độ mobile. Hai phiên bản dùng cùng máy và cùng bộ dữ liệu mẫu 34 điểm, mỗi bản đo ba lượt.</p>
+<table>
+  <thead>
+      <tr>
+          <th style="text-align: left">Chỉ số</th>
+          <th style="text-align: right">Trước</th>
+          <th style="text-align: right">Sau</th>
+      </tr>
+  </thead>
+  <tbody>
+      <tr>
+          <td style="text-align: left">Điểm hiệu năng</td>
+          <td style="text-align: right">69/100</td>
+          <td style="text-align: right">98/100</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Hiển thị nội dung đầu tiên (FCP)</td>
+          <td style="text-align: right">2,37 giây</td>
+          <td style="text-align: right">1,47 giây</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Hiển thị nội dung lớn nhất (LCP)</td>
+          <td style="text-align: right">3,98 giây</td>
+          <td style="text-align: right">1,99 giây</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Tổng thời gian chặn (TBT)</td>
+          <td style="text-align: right">660 ms</td>
+          <td style="text-align: right">120 ms</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Dung lượng tải ban đầu</td>
+          <td style="text-align: right">431.720 byte</td>
+          <td style="text-align: right">163.258 byte</td>
+      </tr>
+      <tr>
+          <td style="text-align: left">Số tệp font</td>
+          <td style="text-align: right">15</td>
+          <td style="text-align: right">3</td>
+      </tr>
+  </tbody>
+</table>
+<p>Ba lượt sau tối ưu đạt 98, 77 và 98 điểm. Lượt 77 điểm có một tác vụ khoảng 851 ms không rõ nguồn. Đây là số đo trên máy cục bộ, không phải đo qua CloudFront. Nguồn: <a href="https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/UI-SKY-REVIEW.md">UI-SKY-REVIEW.md</a>.</p>
+<h4 id="kiểm-tra-trên-aws-console">Kiểm tra trên AWS Console</h4>
+<p>Region <strong>Asia Pacific (Sydney)</strong>. Ẩn Account ID và thông tin liên hệ khi lưu ảnh từ AWS Console.</p>
+<ol>
+<li><strong>CloudFront → Distributions</strong> → distribution của stack → <strong>Origins</strong>: origin là web bucket, dùng Origin Access Control.</li>
+</ol>
+<figure class="console-shot">
+  <img src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/console/5.5-cloudfront-origin.png" alt="CloudFront Origins · origin web-s3 dùng bucket S3 và có Origin Access Control" loading="lazy">
+  <figcaption>CloudFront Origins · origin web-s3 dùng bucket S3 và có Origin Access Control</figcaption>
+</figure>
+<ol start="2">
+<li><strong>S3</strong> → web bucket → <strong>Permissions</strong>: Block all public access = On; bucket policy chỉ cho phép CloudFront đọc.</li>
+</ol>
+<figure class="console-shot">
+  <img src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/console/5.5-s3-block-public.png" alt="Amazon S3 Permissions · web bucket bật Block all public access" loading="lazy">
+  <figcaption>Amazon S3 Permissions · web bucket bật Block all public access</figcaption>
+</figure>
+<ol start="3">
+<li><strong>CloudFront → Policies → Response headers</strong>: policy có <code>Content-Security-Policy</code>.</li>
+</ol>
+<figure class="console-shot">
+  <img src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/console/5.5-csp-policy.png" alt="CloudFront Security headers · policy aqi-pipeline-security-headers cấu hình Content-Security-Policy" loading="lazy">
+  <figcaption>CloudFront Security headers · policy aqi-pipeline-security-headers cấu hình Content-Security-Policy</figcaption>
+</figure>
+<h4 id="kiểm-tra-bảo-mật-phía-web">Kiểm tra bảo mật phía web</h4>
+<div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-bash" data-lang="bash"><span style="display:flex;"><span>curl -sI https://&lt;WebsiteUrl&gt;/ | grep -iE <span style="color:#e6db74">&#34;content-security|strict-transport|x-frame&#34;</span>
+</span></span><span style="display:flex;"><span>curl -s -o /dev/null -w <span style="color:#e6db74">&#34;%{http_code}\n&#34;</span> https://&lt;web-bucket&gt;.s3.ap-southeast-2.amazonaws.com/index.html   <span style="color:#75715e"># 403</span>
+</span></span><span style="display:flex;"><span>curl -s -o /dev/null -w <span style="color:#e6db74">&#34;%{http_code}\n&#34;</span> https://&lt;WebsiteUrl&gt;/raw/air_quality/                          <span style="color:#75715e"># 403/404</span>
+</span></span></code></pre></div><p><img alt="S3 trực tiếp trả 403" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/access.png"></p>
+
+
+
+
+
+<footer class=" footline" >
+	
+</footer>
+
+        
+        </div> 
+        
+
+      </div>
+
+    <div id="navigation">
+        
+        
+        
+        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                        
+                    
+                    
+
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                        
+                        
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+                        
+            
+            
+                
+                    
+                
+                
+
+                    
+                    
+                    
+
+                    
+            
+        
+                    
+            
+        
+        
+        
+
+
+	 
+	 
+		
+			<a class="nav nav-prev" href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.4-ingest-and-backfill/" title="Thu thập và nạp dữ liệu lịch sử"> <i class="fa fa-chevron-left"></i></a>
+		
+		
+			<a class="nav nav-next" href="https://hoangbuu113.github.io/FCAJ-Report/vi/5-workshop/5.6-athena/" title="Phân tích bằng Athena" style="margin-right: 0px;"><i class="fa fa-chevron-right"></i></a>
+		
+	
+    </div>
+
+    </section>
+    
+    <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
+      <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
+    </div>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798655669"></script>
+    <script>hljs.initHighlightingOnLoad();</script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798655669"></script>
+
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798655669" rel="stylesheet" />
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798655669"></script>
+    <script>
+        mermaid.initialize({ startOnLoad: true });
+    </script>
+    
+
+  </body>
+</html>
