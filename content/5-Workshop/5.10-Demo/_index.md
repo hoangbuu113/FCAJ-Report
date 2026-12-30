@@ -29,7 +29,7 @@ The production stack `aqi-pipeline` was deployed in Sydney on 14 December 2026 f
 
 #### Team demo video
 
-A 5 minute, 12 second demo of the production stack was added to the team repository on 23 December 2026. [Demo video](https://d24mmvmp0on6hb.cloudfront.net/workshop/demo.mp4) · [GitHub video archive](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
+A 5 minute, 12 second demo of the production stack was added to the team repository on 23 December 2026. [Watch the silent demo on Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)
 
 {{% notice note %}}
 The video shows my teammate's Sky design and the update that displays AQI readings first and loads charts on scroll.

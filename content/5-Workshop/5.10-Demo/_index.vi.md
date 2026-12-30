@@ -29,7 +29,7 @@ Stack production `aqi-pipeline` triển khai tại Sydney ngày 14/12/2026 để
 
 #### Video demo của nhóm
 
-Video demo trên stack production dài 5 phút 12 giây, lưu trong repo nhóm ngày 23/12/2026. [Video demo](https://d24mmvmp0on6hb.cloudfront.net/workshop/demo.mp4) · [Bản lưu trên GitHub](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
+Video demo trên stack production dài 5 phút 12 giây, lưu trong repo nhóm ngày 23/12/2026. [Xem video demo không tiếng trên Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)
 
 {{% notice note %}}
 Video dùng giao diện Sky do bạn cùng nhóm thiết kế và bản cập nhật ưu tiên hiện AQI trước, tải biểu đồ khi cuộn tới.
