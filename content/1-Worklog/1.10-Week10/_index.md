@@ -14,7 +14,7 @@ pre: " <b> 1.10. </b> "
 
 I held the DEPLOY-01 turn and approved the change set for the `aqi-pipeline` stack in Sydney. The team recorded two Scheduler runs covering all 34 locations, the 90-day backfill and the Athena checks.
 
-[Task Board](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/TASK-BOARD.md) · [Triển khai Sydney](https://github.com/thiujt/AWS-Project/commit/3351cb8) · [Ingest](https://github.com/thiujt/AWS-Project/commit/4eb6c1c)
+[Task Board](https://github.com/thiujt/AWS-Project/blob/74e0e289eb95a450b10724e4b44c9e4d4aeff4c9/air-quality-pipeline/docs/TASK-BOARD.md) · [Triển khai Sydney](https://github.com/thiujt/AWS-Project/commit/3351cb8) · [Ingest](https://github.com/thiujt/AWS-Project/commit/4eb6c1c)
 
 ## 15 Dec 2026
 

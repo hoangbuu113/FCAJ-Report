@@ -51,7 +51,9 @@ Dữ liệu thô kiểm tra trên S3 (trang 5.4) và bằng truy vấn Athena (t
 
 #### Chi phí: dự toán so với thực tế
 
-![AWS Pricing Calculator](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
+![Dự toán Phase 0 từ bản xuất AWS Pricing Calculator](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
+
+[Bản xuất JSON của dự toán Phase 0](https://github.com/hoangbuu113/FCAJ-Report/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
 
 | | Giá trị |
 |---|---:|
@@ -72,10 +74,6 @@ Region **Asia Pacific (Sydney)**. Ẩn Account ID và thông tin liên hệ khi 
 1. **Billing and Cost Management → Cost Explorer**: chi phí theo ngày 15–21/12/2026.
 
 {{< console file="5.8-cost-explorer.png" alt="Bảng Cost Explorer theo ngày cho giai đoạn 15–21/12/2026 UTC, toàn tài khoản, đã loại Credit. Console làm tròn tổng chi phí thành 0,07 USD." >}}
-
-2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
-
-{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
 
 #### Tối ưu chi phí
 

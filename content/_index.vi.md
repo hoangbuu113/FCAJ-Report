@@ -24,7 +24,7 @@ Nhóm **nice** xây dựng dashboard chất lượng không khí theo giờ cho 
 
 Với vai trò Frontend Developer, mình đề xuất sửa thanh điều hướng, biểu tượng và cách hiển thị cảnh báo dữ liệu cũ, rồi duyệt bản cập nhật dashboard. Trên AWS, mình giữ lượt triển khai, duyệt các thay đổi hạ tầng và xác nhận đã nhận đủ hai email thử ALARM và OK. Các trang Worklog dẫn đến biên bản và commit của dự án.
 
-[Dashboard](https://d24mmvmp0on6hb.cloudfront.net/) · [Video demo](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4) · [Mã nguồn](https://github.com/thiujt/AWS-Project)
+[Dashboard](https://d24mmvmp0on6hb.cloudfront.net/) · [Video demo](https://d24mmvmp0on6hb.cloudfront.net/workshop/demo.mp4) · [Mã nguồn](https://github.com/thiujt/AWS-Project)
 
 ## Nội dung báo cáo
 

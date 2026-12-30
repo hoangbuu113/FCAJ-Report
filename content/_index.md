@@ -24,7 +24,7 @@ Team **nice** built an hourly air quality dashboard for 34 representative locati
 
 My role focused on the frontend. I requested changes to the navigation, logo and stale-data notice, and approved the updated dashboard for publication. On AWS, I held the deployment turn, approved infrastructure changes and confirmed receipt of both the ALARM and OK test emails. The Worklog links to the project records and commits.
 
-[Dashboard](https://d24mmvmp0on6hb.cloudfront.net/) · [Demo video](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4) · [Source](https://github.com/thiujt/AWS-Project)
+[Dashboard](https://d24mmvmp0on6hb.cloudfront.net/) · [Demo video](https://d24mmvmp0on6hb.cloudfront.net/workshop/demo.mp4) · [Source](https://github.com/thiujt/AWS-Project)
 
 ## Contents
 

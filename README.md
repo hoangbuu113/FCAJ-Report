@@ -1,6 +1,6 @@
 # Báo cáo thực tập FCAJ của Lâm Hoàng Bửu
 
-[Đọc bản tiếng Việt trên AWS](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/vi/index.html) · [Bản tiếng Anh](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/en/index.html) · [Dashboard chất lượng không khí](https://d24mmvmp0on6hb.cloudfront.net/) · [Video demo](https://github.com/thiujt/AWS-Project/blob/ddb9591e143b94d0f075a0b7a0f035bc6e8b55cb/workshop/demo.mp4)
+[Đọc bản tiếng Việt trên AWS](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/vi/index.html) · [Bản tiếng Anh](https://d24mmvmp0on6hb.cloudfront.net/workshop/fcaj/en/index.html) · [Dashboard chất lượng không khí](https://d24mmvmp0on6hb.cloudfront.net/) · [Video demo](https://d24mmvmp0on6hb.cloudfront.net/workshop/demo.mp4)
 
 Bản review chứa nội dung song ngữ, nhật ký 12 tuần, ba bài viết đã đăng, hai buổi sự kiện, Workshop và phần tự đánh giá. Mã sinh viên, số điện thoại và ảnh cá nhân lưu trong hồ sơ nộp.
 
@@ -15,7 +15,7 @@ Bản review chứa nội dung song ngữ, nhật ký 12 tuần, ba bài viết 
 | Tự đánh giá | [Xem](content/6-Self-evaluation/_index.vi.md) | [View](content/6-Self-evaluation/_index.md) |
 | Góp ý | [Xem](content/7-Feedback/_index.vi.md) | [View](content/7-Feedback/_index.md) |
 
-Bộ minh chứng có ảnh cho 20/22 mục Console, gồm trạng thái `DELETE_COMPLETE` của QA. Dự toán Sydney dùng [bản xuất AWS Pricing Calculator](evidence/phase-0-calculator.json). Ảnh dọn stack production bổ sung sau demo. [Checklist ảnh](SCREENSHOTS.md)
+Bộ minh chứng có ảnh cho 20 mục Console, gồm trạng thái `DELETE_COMPLETE` của QA. Dự toán Sydney dùng [bản xuất AWS Pricing Calculator](evidence/phase-0-calculator.json). Nhóm lên lịch dọn production sau khi chấm báo cáo. [Checklist ảnh](SCREENSHOTS.md)
 
 ## Xem trên máy
 

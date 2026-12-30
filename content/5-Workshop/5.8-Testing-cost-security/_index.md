@@ -51,7 +51,9 @@ Raw data is checked in S3 (page 5.4) and with Athena queries (page 5.6). Logs an
 
 #### Cost: estimate versus reality
 
-![AWS Pricing Calculator](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
+![Phase 0 estimate from the AWS Pricing Calculator export](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
+
+[Phase 0 estimate JSON export](https://github.com/hoangbuu113/FCAJ-Report/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
 
 | | Value |
 |---|---:|
@@ -72,10 +74,6 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account
 1. **Billing and Cost Management → Cost Explorer**: daily cost 15–21 Dec 2026.
 
 {{< console file="5.8-cost-explorer.png" alt="Cost Explorer daily breakdown for 15–21 December 2026 UTC, across the account with Credit excluded. The console rounds the total to USD 0.07." >}}
-
-2. **Pricing Calculator → Saved estimates**: estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`.
-
-{{< console file="5.8-pricing-calculator.png" alt="Pricing Calculator → Saved estimates" >}}
 
 #### Cost optimisation
 

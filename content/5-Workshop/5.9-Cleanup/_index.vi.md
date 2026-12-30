@@ -24,7 +24,7 @@ Nhóm đã chạy quy trình này trên stack QA (CloudFormation báo `DELETE_CO
 ![Dọn stack QA](/images/5-Workshop/cleanup-qa.png)
 
 {{% notice info %}}
-Stack production phục vụ demo. Nhóm dự kiến lưu báo cáo và video trước, rồi thống nhất thời điểm dọn production sau demo. Minh chứng `DELETE_COMPLETE` của production sẽ bổ sung sau khi thực hiện.
+Stack production phục vụ demo và chấm báo cáo. Nhóm sẽ thống nhất thời điểm dọn sau khi chấm và lưu lại báo cáo cùng video trước khi thực hiện.
 {{% /notice %}}
 
 Kiểm tra thủ công sau khi xoá: CloudFormation không còn `aqi-pipeline`; S3 không còn hai bucket; CloudFront không còn distribution; CloudWatch không còn alarm `aqi-pipeline-*` và dashboard `aqi-pipeline-ops`. Nếu không dùng SAM nữa thì xoá cả stack `aws-sam-cli-managed-default`. Sau 24–48 giờ, mở **Billing → Bills** để chắc không còn phát sinh chi phí.
@@ -36,11 +36,6 @@ Region **Asia Pacific (Sydney)**. Ẩn Account ID và thông tin liên hệ khi 
 1. **CloudFormation → Stacks**, bộ lọc **Deleted**: stack QA ở trạng thái `DELETE_COMPLETE`.
 
 {{< console file="5.9-cfn-deleted.png" alt="CloudFormation dùng bộ lọc Deleted và hiển thị stack aqi-pipeline-qa ở trạng thái DELETE_COMPLETE" >}}
-
-2. Sau khi nhóm dọn production sau demo, trên cùng màn hình: stack production `aqi-pipeline` ở trạng thái `DELETE_COMPLETE`.
-
-{{< console file="5.9-cfn-deleted-prod.png" alt="Stack production aqi-pipeline đã xoá" >}}
-
 
 #### Kết quả đạt được
 

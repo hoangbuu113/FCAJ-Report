@@ -1,6 +1,6 @@
-# Ảnh AWS Console cần chụp cho Workshop (phần chung của nhóm)
+# Minh chứng AWS Console cho Workshop
 
-Danh sách gồm 22 mục minh chứng cho Workshop. Bản này có ảnh cho 20 mục, gồm cả dọn stack QA. Mục 20 dùng [bản xuất AWS Calculator](evidence/phase-0-calculator.json). Mục 22 bổ sung sau khi nhóm thực hiện cleanup production.
+Đã có ảnh cho cả 20 mục bên dưới, gồm cả minh chứng dọn stack QA. Dự toán Phase 0 nằm trong [bản xuất AWS Pricing Calculator](evidence/phase-0-calculator.json). Nhóm lên lịch dọn production sau khi chấm báo cáo.
 
 ## Cách chụp
 
@@ -33,6 +33,4 @@ Danh sách gồm 22 mục minh chứng cho Workshop. Bản này có ảnh cho 20
 | 17 | 5.7 | `5.7-logs.png` | CloudWatch → Log groups → log Lambda, một lượt chạy thành công |
 | 18 | 5.7 | `5.7-heartbeat.png` | Alarm Heartbeat → biểu đồ và metric math `FILL(age,181)` |
 | 19 | 5.8 | `5.8-cost-explorer.png` | Billing and Cost Management → Cost Explorer → chi phí theo ngày 15–21/12/2026 |
-| 20 | 5.8 | `5.8-pricing-calculator.png` | Pricing Calculator → Saved estimates → `FCAJ-AQI-Pipeline-Sydney-Phase-0` |
-| 21 | 5.9 | `5.9-cfn-deleted.png` | CloudFormation → Stacks, bộ lọc Deleted → stack QA `DELETE_COMPLETE` |
-| 22 | 5.9 | `5.9-cfn-deleted-prod.png` | Sau cleanup production, CloudFormation với bộ lọc Deleted → `aqi-pipeline` `DELETE_COMPLETE` |
+| 20 | 5.9 | `5.9-cfn-deleted.png` | CloudFormation → Stacks, bộ lọc Deleted → stack QA `DELETE_COMPLETE` |

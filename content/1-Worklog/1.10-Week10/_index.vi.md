@@ -14,7 +14,7 @@ pre: " <b> 1.10. </b> "
 
 Mình giữ lượt DEPLOY-01 và duyệt change set cho stack `aqi-pipeline` tại Sydney. Biên bản của nhóm ghi nhận hai lượt Scheduler thu thập đủ 34 điểm, cùng kết quả nạp 90 ngày và kiểm tra Athena.
 
-[Task Board](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/TASK-BOARD.md) · [Triển khai Sydney](https://github.com/thiujt/AWS-Project/commit/3351cb8) · [Ingest](https://github.com/thiujt/AWS-Project/commit/4eb6c1c)
+[Task Board](https://github.com/thiujt/AWS-Project/blob/74e0e289eb95a450b10724e4b44c9e4d4aeff4c9/air-quality-pipeline/docs/TASK-BOARD.md) · [Triển khai Sydney](https://github.com/thiujt/AWS-Project/commit/3351cb8) · [Ingest](https://github.com/thiujt/AWS-Project/commit/4eb6c1c)
 
 ## 15/12/2026
 

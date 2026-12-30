@@ -12,7 +12,7 @@ pre: " <b> 1.8. </b> "
 
 Mình đọc phạm vi ban đầu của Air Quality Pipeline và phác ba bước nghiệm thu. Sau một lượt ingest, mình sẽ so timestamp và số điểm, truy vấn một điểm theo ngày bằng Athena, rồi mở snapshot trên dashboard để đối chiếu. Mỗi bước tương ứng với một đầu ra mình có thể lưu làm minh chứng.
 
-[Master Plan v2.2](https://github.com/thiujt/AWS-Project/blob/main/AWS_Air_Quality_Pipeline_Master_Plan_v2.2.md) · [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
+[Master Plan v2.2](https://github.com/thiujt/AWS-Project/blob/74e0e289eb95a450b10724e4b44c9e4d4aeff4c9/AWS_Air_Quality_Pipeline_Master_Plan_v2.2.md) · [AWS SAM](https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/what-is-sam.html)
 
 ## 04/12/2026 · Bàn giao Phase 0 và chốt hợp đồng dữ liệu · Ngày văn phòng
 
@@ -20,4 +20,4 @@ Mình đọc phạm vi ban đầu của Air Quality Pipeline và phác ba bướ
 
 Phần bàn giao trong PR #1 đưa cấu hình AWS tại Sydney, minh chứng Phase 0, kiểm tra đầu vào API và Data Contract v1 vào repo nhóm. Mình ghi lại quy ước thời gian, cách đặt khóa S3 và điều kiện để nhóm chuyển sang ingest. Task Board đánh dấu HANDOFF-01 đã hoàn thành.
 
-[PR #1 · HANDOFF-01](https://github.com/thiujt/AWS-Project/pull/1) · [Phase 0 và Data Contract](https://github.com/thiujt/AWS-Project/commit/e3f808a) · [Task Board](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/TASK-BOARD.md)
+[PR #1 · HANDOFF-01](https://github.com/thiujt/AWS-Project/pull/1) · [Phase 0 và Data Contract](https://github.com/thiujt/AWS-Project/commit/e3f808a) · [Task Board](https://github.com/thiujt/AWS-Project/blob/74e0e289eb95a450b10724e4b44c9e4d4aeff4c9/air-quality-pipeline/docs/TASK-BOARD.md)
