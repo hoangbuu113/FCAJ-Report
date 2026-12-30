@@ -1,0 +1,29 @@
+# Rà soát hồ sơ FCAJ · Lâm Hoàng Bửu
+
+Bản duyệt gồm báo cáo VI/EN, nhật ký theo ngày và minh chứng đồ án. Xem [README](README.md) để mở từng phần.
+
+## Trạng thái hồ sơ
+
+| Mục | Trạng thái |
+|---|---|
+| Trang bìa | Đã bổ sung đơn vị AWS First Cloud AI Journey (FCAJ) và vị trí Frontend Developer. |
+| Worklog | Đã xác nhận nội dung sáu buổi đã rà. Tuần 12 ghi lịch đã đăng ký ngày 30/12 để rà soát và nộp báo cáo. |
+| Sự kiện | Đã có nội dung và địa điểm tầng 26 Bitexco cho hai buổi 12/12 và 19/12. Ảnh check-in có trong hồ sơ nộp. |
+| Blog | Cả ba bài trong AWS Study Group VN có link, ngày đăng 26/12/2026 và ảnh chụp bài gốc trong mục Blog của bản Việt và bản Anh. |
+| Tự đánh giá và góp ý | Đã hoàn thành tám tiêu chí kèm minh chứng, mức hài lòng 10/10 và góp ý về mẫu biên bản kiểm thử và ảnh Console. |
+| Workshop | Hai ngôn ngữ có 11 chương. Đã có ảnh cho 20/22 mục trong danh sách. Dự toán Phase 0 có minh chứng từ bản xuất AWS Calculator. Mục 5.9 đã có ảnh stack QA ở trạng thái DELETE_COMPLETE. Ảnh production bổ sung sau khi nhóm dọn stack sau demo. Sơ đồ nộp cần nhóm xác nhận. |
+
+Danh sách ảnh và đường dẫn đặt tệp ở [SCREENSHOTS.md](SCREENSHOTS.md). Phân công và trạng thái nhóm nằm trên [Task Board](https://github.com/thiujt/AWS-Project/blob/main/air-quality-pipeline/docs/TASK-BOARD.md).
+
+## Xem thử trên máy
+
+Dùng Hugo Extended 0.134.3. Mỗi trang có hai bản `_index.vi.md` và `_index.md`.
+
+```powershell
+hugo server --bind 127.0.0.1 --port 5332 --baseURL http://127.0.0.1:5332/FCAJ-Report/
+```
+
+- [Tiếng Việt](http://127.0.0.1:5332/FCAJ-Report/vi/)
+- [English](http://127.0.0.1:5332/FCAJ-Report/en/)
+
+`config.toml` dùng địa chỉ CloudFront của báo cáo. Lệnh trên đặt địa chỉ xem thử cục bộ cho phiên Hugo.
