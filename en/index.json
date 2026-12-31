@@ -18,7 +18,7 @@
 	"title": "Worklog",
 	"tags": [],
 	"description": "",
-	"content": "The log uses calendar weeks and records nine office days and two events. The entries link to the documentation, commits, assignments or AWS test records used in the work.\nWeek Topic 1 Hourly data flow 2 Permissions for scheduled tasks 3 Estimating cost from scheduled runs 4 Checking completeness with Athena 5 Daily storage and safe retries 6 Monitoring runs and data age 7 Investigating stale dashboard readings 8 Preparing and handing off Phase 1 9 Expanding to 34 locations 10 Sydney deployment and alert verification 11 Dashboard performance and report handoff 12 Final report review and submission "
+	"content": "The FCAJ Portal calendar shows nine dates marked Completed and two marked Checked In. See the Events section for the two sessions on 12 and 19 December. Each week\u0026rsquo;s project milestones link to the relevant records.\nWeek FCAJ Portal calendar (2026) Topic 1 14 Oct · Completed Hourly data flow 2 22 Oct · Completed Permissions for scheduled tasks 3 27 Oct · Completed Estimating cost from scheduled runs 4 — Checking completeness with Athena 5 10 Nov · Completed Daily storage and safe retries 6 — Monitoring runs and data age 7 27 Nov · Completed Investigating stale dashboard readings 8 2 Dec, 4 Dec · Completed Preparing and handing off Phase 1 9 8 Dec · Completed Expanding to 34 locations 10 19 Dec · Checked In Sydney deployment and alert verification 11 24 Dec · Completed Dashboard performance and report handoff 12 31 Dec · Checked In Final report review and submission "
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/5-workshop/5.1-overview/",
@@ -207,7 +207,7 @@
 	"title": "Week 9 · Expanding to 34 locations",
 	"tags": [],
 	"description": "",
-	"content": "7 Dec 2026 – 13 Dec 2026\n8 Dec 2026 · Expand coverage and verify the 34-location dashboard · Office day Documented work\nI chose one representative location for each of the 34 provinces and cities. I requested changes to the navigation and asked to move the stale-data notice into an expandable section. The integrated build shared the catalogue across Lambda, Glue and the dashboard, retained the five original IDs and passed 49/49 local tests.\nDanh mục 34 điểm · Kiểm tra tích hợp · Điều hướng và độ mới\n12 Dec 2026 · Cloud Mastery × FCAJ — CloudOps Event attendance\nWorkshop summary and check-in photo\n"
+	"content": "7 Dec 2026 – 13 Dec 2026\n8 Dec 2026 · Expand coverage and verify the 34-location dashboard · Office day Documented work\nI chose one representative location for each of the 34 provinces and cities. I requested changes to the navigation and asked to move the stale-data notice into an expandable section. The integrated build shared the catalogue across Lambda, Glue and the dashboard, retained the five original IDs and passed 49/49 local tests.\nDanh mục 34 điểm · Kiểm tra tích hợp · Điều hướng và độ mới\n12 Dec 2026 · Cloud Mastery × FCAJ — CloudOps Event attendance\nWorkshop summary and attendance photo\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/5-workshop/5.9-cleanup/",
@@ -221,7 +221,7 @@
 	"title": "Week 10 · Sydney deployment and alert verification",
 	"tags": [],
 	"description": "",
-	"content": "14 Dec 2026 – 20 Dec 2026\n14 Dec 2026 Documented work\nI held the DEPLOY-01 turn and approved the change set for the aqi-pipeline stack in Sydney. The team recorded two Scheduler runs covering all 34 locations, the 90-day backfill and the Athena checks.\nTask Board · Triển khai Sydney · Ingest\n15 Dec 2026 Documented work\nI confirmed receipt of both the ALARM and OK test emails sent from CloudWatch through SNS. The team recorded the CloudFront dashboard checks in the same review.\nCloudFront · SNS\n17 Dec 2026 Documented work\nI approved the T11 retest on AWS and approved the Heartbeat change set after the team checked its scope. The QA retest used nine 15-minute periods to measure alert and recovery times.\nT11 QA · Nghiệm thu Phase 6–7\nThe QA alarm entered ALARM after 2 hours, 15 minutes and 17 seconds. The production update reached UPDATE_COMPLETE at 23:13 Vietnam time. CloudFormation rollout\n18 Dec 2026 Documented work\nThe production rollout record shows that the 00:05 run on 18 December wrote all 34 locations. Heartbeat returned to OK after fresh data arrived.\nHeartbeat production\n19 Dec 2026 · Using AI and writing prompts Event attendance\nEvent notes and check-in photo\n"
+	"content": "14 Dec 2026 – 20 Dec 2026\n19 Dec 2026 · Using AI and writing prompts The FCAJ Portal calendar shows Checked In on 19 December. The session covered using AI to analyse problems and writing prompts that specify the context, task and expected result. Event notes and attendance photo\nDocumented project milestones 14 Dec 2026 · Sydney deployment I held the DEPLOY-01 turn and approved the change set for the aqi-pipeline stack in Sydney. The team recorded two Scheduler runs covering all 34 locations, the 90-day backfill and the Athena checks.\nTask Board · Triển khai Sydney · Ingest\n15 Dec 2026 · Email alert test I confirmed receipt of both the ALARM and OK test emails sent from CloudWatch through SNS. The team recorded the CloudFront dashboard checks in the same review.\nCloudFront · SNS\n17 Dec 2026 · T11 retest and Heartbeat update I approved the T11 retest on AWS and approved the Heartbeat change set after the team checked its scope. The QA retest used nine 15-minute periods to measure alert and recovery times.\nT11 QA · Nghiệm thu Phase 6–7\nThe QA alarm entered ALARM after 2 hours, 15 minutes and 17 seconds. The production update reached UPDATE_COMPLETE at 23:13 Vietnam time. CloudFormation rollout\n18 Dec 2026 · Post-update run The production rollout record shows that the 00:05 run on 18 December wrote all 34 locations. Heartbeat returned to OK after fresh data arrived.\nHeartbeat production\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/5-workshop/5.10-demo/",
@@ -235,7 +235,7 @@
 	"title": "Week 11 · Dashboard performance and report handoff",
 	"tags": [],
 	"description": "",
-	"content": "21 Dec 2026 – 27 Dec 2026\n23 Dec 2026 Documented work\nThe dashboard update prioritised the AQI reading, deferred the chart library until needed and simplified mobile navigation. The team\u0026rsquo;s acceptance record documented 218/218 verified scheduled slots, cost figures and the demo video.\nDashboard performance · AWS verification\n24 Dec 2026 · Simplify the data guide and propose handoff assignments · Office day Documented work\nI asked to keep the CAMS source, reading explanations and limits of a representative location in the data guide, with architecture details in the report. The handoff assigns me the dashboard, Athena, monitoring and cost review. My teammate prepares the submission diagram for me to check against the stack before it goes into the Workshop.\nTrang Về dữ liệu · Nguồn Hugo · Phân công Phase 8\n"
+	"content": "21 Dec 2026 – 27 Dec 2026\n24 Dec 2026 · Simplify the data guide and propose handoff assignments · Office day Documented work\nI asked to keep the CAMS source, reading explanations and limits of a representative location in the data guide, with architecture details in the report. The handoff assigns me the dashboard, Athena, monitoring and cost review. My teammate prepares the submission diagram for me to check against the stack before it goes into the Workshop.\nTrang Về dữ liệu · Nguồn Hugo · Phân công Phase 8\nProject milestone on 23 Dec 2026 · Dashboard verification The dashboard update prioritised the AQI reading, deferred the chart library until needed and simplified mobile navigation. The team\u0026rsquo;s acceptance record documented 218/218 verified scheduled slots, cost figures and the demo video.\nDashboard performance · AWS verification\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/5-workshop/5.11-troubleshooting/",
@@ -249,7 +249,7 @@
 	"title": "Week 12 · Final report review and submission",
 	"tags": [],
 	"description": "",
-	"content": "28 Dec 2026 – 31 Dec 2026\n31 December 2026 · Review before submission On 31 December, I plan to check both language versions, the supporting evidence and the Workshop link before submitting the final report through the FCAJ Portal.\nFCAJ Workshop submission guide\n"
+	"content": "28 Dec 2026 – 31 Dec 2026\n31 December 2026 · Report review at the office I went to the office on 31 December and the FCAJ Portal calendar shows Checked In. I reviewed both language versions, the evidence photos and the Workshop link in preparation for submission.\nFCAJ Workshop submission guide\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/categories/",

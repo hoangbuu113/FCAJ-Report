@@ -4,7 +4,7 @@
 	"title": "Nhật ký công việc",
 	"tags": [],
 	"description": "",
-	"content": "Nhật ký ghi 9 ngày văn phòng và 2 ngày tham dự sự kiện theo tuần lịch Thứ Hai–Chủ nhật. Các mục công việc có đường dẫn đến tài liệu đã dùng, commit, phân công hoặc biên bản chạy trên AWS.\nTuần Chủ đề 1 Luồng dữ liệu theo giờ 2 Phân quyền cho tác vụ theo lịch 3 Dự toán từ số lượt chạy 4 Kiểm tra tính đầy đủ với Athena 5 Tổ chức dữ liệu ngày và chạy lại 6 Theo dõi lượt chạy và tuổi dữ liệu 7 Kiểm tra dữ liệu cũ trên dashboard 8 Chuẩn bị và bàn giao Phase 1 9 Mở rộng lên 34 điểm 10 Triển khai Sydney và kiểm thử cảnh báo 11 Tối ưu web và bàn giao báo cáo 12 Rà soát và nộp báo cáo "
+	"content": "Theo lịch FCAJ Portal, có 9 ngày Completed và 2 ngày Checked In. Hai sự kiện ngày 12/12 và 19/12 có minh chứng tại mục Sự kiện. Các mốc triển khai và kiểm thử của dự án có nguồn đối chiếu trong từng tuần.\nTuần Lịch FCAJ Portal (2026) Chủ đề 1 14/10 · Completed Luồng dữ liệu theo giờ 2 22/10 · Completed Phân quyền cho tác vụ theo lịch 3 27/10 · Completed Dự toán từ số lượt chạy 4 — Kiểm tra tính đầy đủ với Athena 5 10/11 · Completed Tổ chức dữ liệu ngày và chạy lại 6 — Theo dõi lượt chạy và tuổi dữ liệu 7 27/11 · Completed Kiểm tra dữ liệu cũ trên dashboard 8 02/12, 04/12 · Completed Chuẩn bị và bàn giao Phase 1 9 08/12 · Completed Mở rộng lên 34 điểm 10 19/12 · Checked In Triển khai Sydney và kiểm thử cảnh báo 11 24/12 · Completed Tối ưu web và bàn giao báo cáo 12 31/12 · Checked In Rà soát và nộp báo cáo "
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/1-worklog/1.1-week1/",
@@ -207,7 +207,7 @@
 	"title": "Tuần 9 · Mở rộng lên 34 điểm",
 	"tags": [],
 	"description": "",
-	"content": "07/12/2026 – 13/12/2026\n08/12/2026 · Mở rộng dữ liệu và kiểm tra dashboard cho 34 điểm · Ngày văn phòng Công việc có minh chứng\nMình chọn phạm vi 34 tỉnh, thành, mỗi nơi một điểm đại diện. Mình cũng đề nghị sửa thanh điều hướng và chuyển cảnh báo dữ liệu cũ vào mục Xem thêm. Bản tích hợp đồng bộ danh mục giữa Lambda, Glue và dashboard, giữ ID của năm điểm ban đầu và đạt 49/49 bài kiểm thử tại máy.\nDanh mục 34 điểm · Kiểm tra tích hợp · Điều hướng và độ mới\n12/12/2026 · Cloud Mastery × FCAJ — CloudOps Tham gia sự kiện\nNội dung workshop và ảnh check-in\n"
+	"content": "07/12/2026 – 13/12/2026\n08/12/2026 · Mở rộng dữ liệu và kiểm tra dashboard cho 34 điểm · Ngày văn phòng Công việc có minh chứng\nMình chọn phạm vi 34 tỉnh, thành, mỗi nơi một điểm đại diện. Mình cũng đề nghị sửa thanh điều hướng và chuyển cảnh báo dữ liệu cũ vào mục Xem thêm. Bản tích hợp đồng bộ danh mục giữa Lambda, Glue và dashboard, giữ ID của năm điểm ban đầu và đạt 49/49 bài kiểm thử tại máy.\nDanh mục 34 điểm · Kiểm tra tích hợp · Điều hướng và độ mới\n12/12/2026 · Cloud Mastery × FCAJ — CloudOps Tham gia sự kiện\nNội dung workshop và ảnh tham dự\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/5-workshop/5.9-cleanup/",
@@ -221,7 +221,7 @@
 	"title": "Tuần 10 · Triển khai Sydney và kiểm thử cảnh báo",
 	"tags": [],
 	"description": "",
-	"content": "14/12/2026 – 20/12/2026\n14/12/2026 Công việc có minh chứng\nMình giữ lượt DEPLOY-01 và duyệt change set cho stack aqi-pipeline tại Sydney. Biên bản của nhóm ghi nhận hai lượt Scheduler thu thập đủ 34 điểm, cùng kết quả nạp 90 ngày và kiểm tra Athena.\nTask Board · Triển khai Sydney · Ingest\n15/12/2026 Công việc có minh chứng\nMình xác nhận đã nhận cả email thử ALARM lẫn OK từ CloudWatch qua SNS. Nhóm lưu kết quả kiểm tra dashboard CloudFront trong cùng đợt nghiệm thu.\nCloudFront · SNS\n17/12/2026 Công việc có minh chứng\nMình duyệt thử lại T11 trên AWS và duyệt change set cập nhật Heartbeat sau khi nhóm đối chiếu phạm vi thay đổi. Phép thử trên QA dùng 9 kỳ 15 phút để đo thời gian cảnh báo và phục hồi.\nT11 QA · Nghiệm thu Phase 6–7\nAlarm QA chuyển ALARM sau 2 giờ 15 phút 17 giây. CloudFormation ghi production đạt UPDATE_COMPLETE lúc 23:13 giờ Việt Nam. CloudFormation rollout\n18/12/2026 Công việc có minh chứng\nBiên bản sau cập nhật ghi nhận lượt 00:05 ngày 18/12 thu thập đủ 34 điểm. Heartbeat trở về trạng thái OK sau lượt chạy.\nHeartbeat production\n19/12/2026 · Ứng dụng AI và viết prompt Tham gia sự kiện\nGhi chú sự kiện và ảnh check-in\n"
+	"content": "14/12/2026 – 20/12/2026\n19/12/2026 · Ứng dụng AI và viết prompt Lịch FCAJ Portal ghi Checked In ngày 19/12. Trong buổi chia sẻ này, mình tìm hiểu cách dùng AI để phân tích vấn đề và cách viết prompt có đủ bối cảnh, yêu cầu và kết quả mong đợi. Ghi chú sự kiện và ảnh tham dự\nMốc dự án có minh chứng 14/12/2026 · Triển khai tại Sydney Mình giữ lượt DEPLOY-01 và duyệt change set cho stack aqi-pipeline tại Sydney. Biên bản của nhóm ghi nhận hai lượt Scheduler thu thập đủ 34 điểm, cùng kết quả nạp 90 ngày và kiểm tra Athena.\nTask Board · Triển khai Sydney · Ingest\n15/12/2026 · Thử luồng cảnh báo qua email Mình xác nhận đã nhận cả email thử ALARM lẫn OK từ CloudWatch qua SNS. Nhóm lưu kết quả kiểm tra dashboard CloudFront trong cùng đợt nghiệm thu.\nCloudFront · SNS\n17/12/2026 · Thử lại T11 và cập nhật Heartbeat Mình duyệt thử lại T11 trên AWS và duyệt change set cập nhật Heartbeat sau khi nhóm đối chiếu phạm vi thay đổi. Phép thử trên QA dùng 9 kỳ 15 phút để đo thời gian cảnh báo và phục hồi.\nT11 QA · Nghiệm thu Phase 6–7\nAlarm QA chuyển ALARM sau 2 giờ 15 phút 17 giây. CloudFormation ghi production đạt UPDATE_COMPLETE lúc 23:13 giờ Việt Nam. CloudFormation rollout\n18/12/2026 · Kiểm tra lượt chạy sau cập nhật Biên bản sau cập nhật ghi nhận lượt 00:05 ngày 18/12 thu thập đủ 34 điểm. Heartbeat trở về trạng thái OK sau lượt chạy.\nHeartbeat production\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/5-workshop/5.10-demo/",
@@ -235,7 +235,7 @@
 	"title": "Tuần 11 · Tối ưu web và bàn giao báo cáo",
 	"tags": [],
 	"description": "",
-	"content": "21/12/2026 – 27/12/2026\n23/12/2026 Công việc có minh chứng\nBản tối ưu ưu tiên hiện AQI trước, tải biểu đồ khi cần và rút gọn điều hướng trên điện thoại. Hồ sơ nghiệm thu của nhóm ghi nhận 218/218 khung giờ theo lịch, số liệu chi phí và video demo.\nDashboard performance · AWS verification\n24/12/2026 · Rút gọn hướng dẫn dữ liệu và phân chia bàn giao · Ngày văn phòng Công việc có minh chứng\nMình đề nghị giữ nguồn CAMS, ý nghĩa chỉ số và giới hạn của điểm đại diện trên trang Về dữ liệu, còn chi tiết kiến trúc đưa vào báo cáo. Theo phân công bàn giao, mình rà dashboard, Athena, giám sát và chi phí. Bạn cùng nhóm chuẩn bị sơ đồ nộp để mình đối chiếu với stack trước khi ghép vào Workshop.\nTrang Về dữ liệu · Nguồn Hugo · Phân công Phase 8\n"
+	"content": "21/12/2026 – 27/12/2026\n24/12/2026 · Rút gọn hướng dẫn dữ liệu và phân chia bàn giao · Ngày văn phòng Công việc có minh chứng\nMình đề nghị giữ nguồn CAMS, ý nghĩa chỉ số và giới hạn của điểm đại diện trên trang Về dữ liệu, còn chi tiết kiến trúc đưa vào báo cáo. Theo phân công bàn giao, mình rà dashboard, Athena, giám sát và chi phí. Bạn cùng nhóm chuẩn bị sơ đồ nộp để mình đối chiếu với stack trước khi ghép vào Workshop.\nTrang Về dữ liệu · Nguồn Hugo · Phân công Phase 8\nMốc dự án ngày 23/12/2026 · Kiểm tra dashboard Bản tối ưu ưu tiên hiện AQI trước, tải biểu đồ khi cần và rút gọn điều hướng trên điện thoại. Hồ sơ nghiệm thu của nhóm ghi nhận 218/218 khung giờ theo lịch, số liệu chi phí và video demo.\nDashboard performance · AWS verification\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/5-workshop/5.11-troubleshooting/",
@@ -249,7 +249,7 @@
 	"title": "Tuần 12 · Rà soát và nộp báo cáo",
 	"tags": [],
 	"description": "",
-	"content": "28/12/2026 – 31/12/2026\nNgày 31/12/2026 · Kiểm tra trước khi nộp Ngày 31/12, mình dự kiến rà lại bản tiếng Việt, bản tiếng Anh, các minh chứng và đường dẫn Workshop trước khi nộp báo cáo cuối kỳ qua FCAJ Portal.\nHướng dẫn nộp Workshop của FCAJ\n"
+	"content": "28/12/2026 – 31/12/2026\n31/12/2026 · Rà soát báo cáo tại văn phòng Mình lên văn phòng ngày 31/12 và lịch FCAJ Portal ghi Checked In. Mình rà lại bản tiếng Việt, bản tiếng Anh, ảnh minh chứng và đường dẫn Workshop để chuẩn bị nộp.\nHướng dẫn nộp Workshop của FCAJ\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/categories/",
