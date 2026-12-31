@@ -1,12 +1,12 @@
 <?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
-    <title>Internship Report</title>
-    <link>https://hoangbuu113.github.io/FCAJ-Report/en/</link>
-    <description>Recent content on Internship Report</description>
+    <title>Vietnam Air Quality Pipeline on AWS on Internship Report</title>
+    <link>https://hoangbuu113.github.io/FCAJ-Workshop/en/</link>
+    <description>Recent content in Vietnam Air Quality Pipeline on AWS on Internship Report</description>
     <generator>Hugo</generator>
     <language>en</language>
     <lastBuildDate></lastBuildDate>
-    <atom:link href="https://hoangbuu113.github.io/FCAJ-Report/en/index.xml" rel="self" type="application/rss+xml" />
+    <atom:link href="https://hoangbuu113.github.io/FCAJ-Workshop/en/index.xml" rel="self" type="application/rss+xml" />
   </channel>
 </rss>
