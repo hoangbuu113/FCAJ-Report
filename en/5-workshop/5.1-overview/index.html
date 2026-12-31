@@ -15,21 +15,21 @@
     <title>Overview and architecture :: Internship Report</title>
 
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798656767" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798656767" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798656767" rel="stylesheet">
 
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798655668"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798656767"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -59,14 +59,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798655668"></script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798655668"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798656767"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798656767"></script>
 <script type="text/javascript">
     
         var baseurl = "https:\/\/hoangbuu113.github.io\/FCAJ-Report\/\/en";
     
 </script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798655668"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798656767"></script>
  
   </div>
 
@@ -902,7 +902,7 @@
 <p>The source is the <a href="https://open-meteo.com/en/docs/air-quality-api">Open-Meteo Air Quality API</a>, a free API that serves output from the European <strong>CAMS model</strong>. Because it is model data, values can differ from the nearest ground station. Each province uses one representative coordinate, usually its administrative centre.</p>
 <h4 id="architecture-diagram">Architecture diagram</h4>
 <p><img alt="Architecture of the 34-location system in Sydney" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.1-Workshop-overview/architecture.png"></p>
-<p>This technical diagram explains the deployed system. The team still needs to confirm the version for FCAJ submission. <a href="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.1-Workshop-overview/architecture.drawio">Draw.io file</a> · <a href="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.1-Workshop-overview/architecture.xml">Technical XML</a></p>
+<p>This diagram matches the architecture in the team repository. <a href="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.1-Workshop-overview/architecture.drawio">Draw.io file</a> · <a href="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.1-Workshop-overview/architecture.xml">XML export</a></p>
 <table>
   <thead>
       <tr>
@@ -954,7 +954,7 @@
 </span></span><span style="display:flex;"><span>raw/air_quality/city=hanoi/dt=2026-12-21/data.jsonl
 </span></span><span style="display:flex;"><span>...
 </span></span><span style="display:flex;"><span>data/dashboard.json                                    ← web bucket, overwritten hourly
-</span></span></code></pre></div><p>Each run rewrites <strong>whole days</strong> instead of appending one line. Reruns never create duplicates, and a missed hour is filled by the next run. The <code>city=</code>/<code>dt=</code> naming lets Athena use partition projection (chapter 5.6).</p>
+</span></span></code></pre></div><p>Each run rewrites <strong>whole days</strong> instead of appending one line. A later run can fill a missed hour if Open-Meteo returns it and the date is still in the ingest window. See <a href="https://hoangbuu113.github.io/FCAJ-Report/en/5-workshop/5.6-athena/">how Athena uses the <code>city</code> and <code>dt</code> partitions</a>.</p>
 <h4 id="my-role-in-the-project">My role in the project</h4>
 <table>
   <thead>
@@ -1612,19 +1612,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798656767"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798656767"></script>
 
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798655669" rel="stylesheet" />
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798655669"></script>
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798656767" rel="stylesheet" />
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798656767"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

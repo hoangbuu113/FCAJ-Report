@@ -15,21 +15,21 @@
     <title>Cleanup and conclusion :: Internship Report</title>
 
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798655668" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798656767" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798656767" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798656767" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798655668" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798656767" rel="stylesheet">
 
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798655668"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798656767"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -59,14 +59,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798655668"></script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798655668"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798656767"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798656767"></script>
 <script type="text/javascript">
     
         var baseurl = "https:\/\/hoangbuu113.github.io\/FCAJ-Report\/\/en";
     
 </script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798655668"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798656767"></script>
  
   </div>
 
@@ -925,25 +925,22 @@
 <h4 id="results">Results</h4>
 <ul>
 <li><strong>218/218 hourly slots</strong> (14–23 Dec 2026) for 34 locations, none incomplete.</li>
-<li>3,060 history partitions; 7 Athena queries under the 10 MB cap.</li>
+<li>3,060 history partitions; 7 Athena queries under the 10 MiB cap.</li>
 <li>20 test cases; one failed first, was diagnosed, fixed and re-verified.</li>
-<li>Real first-week cost USD 0.065 before credits.</li>
+<li>Cost Explorer recorded USD 0.06514 before credits across the account for 15–21 December 2026 (UTC).</li>
 </ul>
 <h4 id="limitations">Limitations</h4>
 <ul>
 <li>CAMS model data, not station measurements; one representative coordinate per province.</li>
-<li>Raw data is JSON Lines; 90-day queries over 34 locations must be split to stay under 10 MB.</li>
-<li>The dashboard uses the default CloudFront domain.</li>
+<li>Raw data is JSON Lines; 90-day queries over 34 locations must be split to stay under 10 MiB.</li>
 </ul>
 <h4 id="next-steps">Next steps</h4>
 <ul>
-<li>Convert raw data to <strong>Parquet</strong> to cut Athena scans and remove the splitting.</li>
+<li>Test <strong>Parquet</strong> and measure Athena scan sizes before deciding whether the queries can run without splitting by location.</li>
 <li>Add real station measurements (OpenAQ) to compare with the model.</li>
-<li>Alert end users through Telegram or Zalo, not only the operator.</li>
-<li>A custom domain with Route 53 and ACM.</li>
 </ul>
 <h4 id="what-i-learned">What I learned</h4>
-<p>For me, deploying was only the first step. Most of the effort went into <strong>proving</strong> that each part worked: SNS emails had to be confirmed, alarms tested by really stopping the data source, cost checked in Cost Explorer, and the QA stack deleted down to <code>DELETE_COMPLETE</code>. Recording evidence while working made writing the Workshop much faster at the end.</p>
+<p>For the Heartbeat test, the team paused the QA schedule and measured how long the alarm took to change state. I confirmed the ALARM and OK emails in a separate test. Recording each result made it easier to check the report later.</p>
 
 
 
@@ -1580,19 +1577,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798656767"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798656767"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798656767"></script>
 
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798655669" rel="stylesheet" />
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798655669"></script>
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798656767" rel="stylesheet" />
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798656767"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>

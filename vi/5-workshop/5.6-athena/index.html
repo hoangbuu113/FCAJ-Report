@@ -15,21 +15,21 @@
     <title>Phân tích bằng Athena :: Báo cáo thực tập</title>
 
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798655669" rel="stylesheet">
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/nucleus.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/fontawesome-all.min.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hybrid.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/featherlight.min.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/perfect-scrollbar.min.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/auto-complete.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/atom-one-dark-reasonable.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme.css?1798656768" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/hugo-theme.css?1798656768" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/theme-workshop.css?1798656768" rel="stylesheet">
     
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798655669" rel="stylesheet">
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/css/student-profile.css?1798656768" rel="stylesheet">
 
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery-3.3.1.min.js?1798656768"></script>
 
     <style>
       :root #header + #content > #left > #rlblock_left{
@@ -59,14 +59,14 @@
     <span data-search-clear=""><i class="fas fa-times"></i></span>
 </div>
 
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798655669"></script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798655669"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/lunr.min.js?1798656768"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/auto-complete.js?1798656768"></script>
 <script type="text/javascript">
     
         var baseurl = "https:\/\/hoangbuu113.github.io\/FCAJ-Report\/\/vi";
     
 </script>
-<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798655669"></script>
+<script type="text/javascript" src="https://hoangbuu113.github.io/FCAJ-Report/js/search.js?1798656768"></script>
  
   </div>
 
@@ -899,7 +899,7 @@
 <p>Chọn workgroup <strong><code>aqi-pipeline-wg</code></strong> trong Query editor:</p>
 <ul>
 <li>Kết quả luôn ghi vào <code>athena-results/</code> của data bucket, mã hoá SSE-S3, tự xoá sau 7 ngày.</li>
-<li><strong>Mỗi truy vấn quét tối đa 10 MB.</strong> Vượt mức này Athena huỷ truy vấn, nên không thể vô tình quét cả bucket.</li>
+<li><strong>Mỗi truy vấn quét tối đa 10 MiB (10.485.760 byte).</strong> Vượt mức này Athena huỷ truy vấn, nên không thể vô tình quét cả bucket.</li>
 </ul>
 <p><img alt="Workgroup và bảng" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.5-Query-with-Athena/workgroup.png"></p>
 <h4 id="bảy-truy-vấn-mẫu">Bảy truy vấn mẫu</h4>
@@ -944,7 +944,7 @@
 </table>
 <p><img alt="Kết quả Q1" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.5-Query-with-Athena/q1.png"></p>
 <p><img alt="Kết quả Q5" src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/5.5-Query-with-Athena/q5.png"></p>
-<h4 id="chạy-được-dưới-giới-hạn-10-mb">Chạy được dưới giới hạn 10 MB</h4>
+<h4 id="chạy-được-dưới-giới-hạn-10-mib">Chạy được dưới giới hạn 10 MiB</h4>
 <p>Trên AWS, Q2 và Q3 mỗi câu quét <strong>8.250.144 byte</strong>, nằm dưới giới hạn. Với 34 điểm × 90 ngày, Q4–Q6 đọc khoảng 24 MB nên bị huỷ. Cách xử lý là chạy theo nhóm tối đa 8 điểm rồi ghép kết quả:</p>
 <div class="highlight"><pre tabindex="0" style="color:#f8f8f2;background-color:#272822;-moz-tab-size:4;-o-tab-size:4;tab-size:4;"><code class="language-sql" data-lang="sql"><span style="display:flex;"><span><span style="color:#66d9ef">WHERE</span> city <span style="color:#66d9ef">IN</span> (<span style="color:#e6db74">&#39;hanoi&#39;</span>, <span style="color:#e6db74">&#39;hcm&#39;</span>, <span style="color:#e6db74">&#39;danang&#39;</span>, <span style="color:#e6db74">&#39;haiphong&#39;</span>, <span style="color:#e6db74">&#39;cantho&#39;</span>, <span style="color:#e6db74">&#39;hue&#39;</span>, <span style="color:#e6db74">&#39;cao_bang&#39;</span>, <span style="color:#e6db74">&#39;tuyen_quang&#39;</span>)
 </span></span><span style="display:flex;"><span>  <span style="color:#66d9ef">AND</span> dt <span style="color:#f92672">&gt;=</span> date_format(<span style="color:#66d9ef">current_date</span> <span style="color:#f92672">-</span> INTERVAL <span style="color:#e6db74">&#39;90&#39;</span> <span style="color:#66d9ef">DAY</span>, <span style="color:#e6db74">&#39;%Y-%m-%d&#39;</span>)
@@ -964,7 +964,7 @@
   <figcaption>Kết quả lần chạy Q6 trong ảnh Console · Completed, 184 dòng, Athena hiển thị 1,39 MB dữ liệu quét</figcaption>
 </figure>
 <ol start="2">
-<li><strong>Athena → Workgroups</strong> → workgroup của dự án: giới hạn dữ liệu quét 10 MB mỗi truy vấn.</li>
+<li><strong>Athena → Workgroups</strong> → workgroup của dự án: giới hạn dữ liệu quét 10 MiB mỗi truy vấn.</li>
 </ol>
 <figure class="console-shot">
   <img src="https://hoangbuu113.github.io/FCAJ-Report/images/5-Workshop/console/5.6-athena-workgroup.png" alt="Athena Execution controls của aqi-pipeline-wg hiển thị Data scanned limit ở mức 10 MB mỗi truy vấn" loading="lazy">
@@ -1613,19 +1613,19 @@
     <div style="left: -1000px; overflow: scroll; position: absolute; top: -1000px; border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;">
       <div style="border: none; box-sizing: content-box; height: 200px; margin: 0px; padding: 0px; width: 200px;"></div>
     </div>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/clipboard.min.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.min.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/perfect-scrollbar.jquery.min.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/jquery.sticky.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/featherlight.min.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/highlight.pack.js?1798656768"></script>
     <script>hljs.initHighlightingOnLoad();</script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798655669"></script>
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798655669"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/modernizr.custom-3.6.0.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/learn.js?1798656768"></script>
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/js/hugo-learn.js?1798656768"></script>
 
-    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798655669" rel="stylesheet" />
-    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798655669"></script>
+    <link href="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.css?1798656768" rel="stylesheet" />
+    <script src="https://hoangbuu113.github.io/FCAJ-Report/mermaid/mermaid.js?1798656768"></script>
     <script>
         mermaid.initialize({ startOnLoad: true });
     </script>
