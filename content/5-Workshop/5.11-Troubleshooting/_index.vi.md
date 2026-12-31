@@ -23,7 +23,7 @@ pre : " <b> 5.11. </b> "
 | Lệnh trong workshop báo lỗi cú pháp trên Windows | Đang chạy trong PowerShell hay cmd | Chạy bằng **Git Bash** |
 | `sam deploy` báo sai tài khoản hoặc hết hạn đăng nhập | `aws sts get-caller-identity --profile fcaj-workshop` | Đăng nhập lại bằng `aws login`, kiểm tra Region `ap-southeast-2` |
 | Không nhận email cảnh báo | SNS → Subscriptions | Bấm link xác nhận trong email đầu tiên (trạng thái phải là `Confirmed`) |
-| Truy vấn Athena bị huỷ vì vượt giới hạn quét | Câu SQL có lọc theo `city` và `dt` không | Thêm điều kiện phân vùng; workgroup chặn ở 10 MB là có chủ đích |
+| Truy vấn Athena bị huỷ vì vượt giới hạn quét | Câu SQL có lọc theo `city` và `dt` không | Thêm điều kiện phân vùng; workgroup chặn ở 10 MiB là có chủ đích |
 | Dashboard hiện dải cảnh báo "dữ liệu cũ" | Scheduler có Enabled không; log Lambda lượt gần nhất | Sửa lỗi trong log rồi gọi tay một lượt `hourly` (trang 5.4, bước 3) |
 | Sửa giao diện xong nhưng trình duyệt vẫn hiện bản cũ | Header `Cache-Control` của `app.js` | Chạy lại `deploy-web.mjs` (có invalidate), chờ khoảng 1 phút |
 | Xoá stack báo lỗi vì bucket còn dữ liệu | Có lượt Lambda nào ghi thêm tệp trong lúc xoá không | Dùng `cleanup.mjs` thay vì xoá tay: script dừng Lambda trước, làm rỗng bucket, nếu lỗi thì làm rỗng lại và thử lần hai |

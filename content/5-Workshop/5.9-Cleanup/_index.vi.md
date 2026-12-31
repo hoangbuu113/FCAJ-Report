@@ -40,23 +40,20 @@ Region **Asia Pacific (Sydney)**. Ẩn Account ID và thông tin liên hệ khi 
 #### Kết quả đạt được
 
 + Chạy liên tục **218/218 khung giờ** (14/12–23/12/2026) cho 34 điểm, không lượt nào thiếu điểm.
-+ 3.060 phân vùng lịch sử, 7 truy vấn Athena chạy dưới giới hạn 10 MB.
++ 3.060 phân vùng lịch sử, 7 truy vấn Athena chạy dưới giới hạn 10 MiB.
 + 20 ca kiểm thử, trong đó một ca không đạt ở lần đầu, đã tìm ra nguyên nhân, sửa và kiểm chứng lại.
-+ Chi phí thực tế tuần đầu 0,065 USD trước credits.
++ Cost Explorer ghi nhận 0,06514 USD trước credits cho toàn tài khoản từ 15 đến 21/12/2026 (UTC).
 
 #### Hạn chế
 
 + Dữ liệu là mô hình CAMS, không phải số đo trạm. Mỗi tỉnh chỉ có một toạ độ đại diện.
-+ Dữ liệu thô lưu dạng JSON Lines. Truy vấn 90 ngày cho 34 điểm phải chia nhóm để không vượt 10 MB.
-+ Dashboard dùng tên miền mặc định của CloudFront.
++ Dữ liệu thô lưu dạng JSON Lines. Truy vấn 90 ngày cho 34 điểm phải chia nhóm để không vượt 10 MiB.
 
 #### Hướng phát triển
 
-+ Chuyển dữ liệu thô sang **Parquet** để giảm lượng quét của Athena và bỏ việc chia nhóm.
++ Thử định dạng **Parquet** và đo lại số byte Athena phải quét trước khi quyết định có thể bỏ chia nhóm hay không.
 + Kết hợp số đo trạm thật (OpenAQ) để so sánh với mô hình.
-+ Gửi cảnh báo qua Telegram hoặc Zalo cho người dùng cuối, không chỉ cho người vận hành.
-+ Gắn tên miền riêng bằng Route 53 và ACM.
 
 #### Điều tôi học được
 
-Với tôi, deploy chỉ là bước đầu. Phần tốn công nhất là **chứng minh** từng thứ chạy đúng: email SNS phải được xác nhận, alarm phải được thử bằng cách tắt nguồn dữ liệu thật, chi phí phải đối chiếu bằng Cost Explorer, và stack QA phải xoá đến `DELETE_COMPLETE`. Ghi bằng chứng ngay khi làm giúp nhóm viết Workshop nhanh hơn nhiều ở cuối kỳ.
+Trong lần thử Heartbeat, nhóm tạm dừng lịch thu thập trên QA để đo thời gian alarm chuyển trạng thái. Mình xác nhận email ALARM và OK ở một phép thử riêng. Lưu kết quả ở từng bước giúp mình dễ đối chiếu khi viết báo cáo.

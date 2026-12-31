@@ -40,23 +40,20 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account
 #### Results
 
 + **218/218 hourly slots** (14–23 Dec 2026) for 34 locations, none incomplete.
-+ 3,060 history partitions; 7 Athena queries under the 10 MB cap.
++ 3,060 history partitions; 7 Athena queries under the 10 MiB cap.
 + 20 test cases; one failed first, was diagnosed, fixed and re-verified.
-+ Real first-week cost USD 0.065 before credits.
++ Cost Explorer recorded USD 0.06514 before credits across the account for 15–21 December 2026 (UTC).
 
 #### Limitations
 
 + CAMS model data, not station measurements; one representative coordinate per province.
-+ Raw data is JSON Lines; 90-day queries over 34 locations must be split to stay under 10 MB.
-+ The dashboard uses the default CloudFront domain.
++ Raw data is JSON Lines; 90-day queries over 34 locations must be split to stay under 10 MiB.
 
 #### Next steps
 
-+ Convert raw data to **Parquet** to cut Athena scans and remove the splitting.
++ Test **Parquet** and measure Athena scan sizes before deciding whether the queries can run without splitting by location.
 + Add real station measurements (OpenAQ) to compare with the model.
-+ Alert end users through Telegram or Zalo, not only the operator.
-+ A custom domain with Route 53 and ACM.
 
 #### What I learned
 
-For me, deploying was only the first step. Most of the effort went into **proving** that each part worked: SNS emails had to be confirmed, alarms tested by really stopping the data source, cost checked in Cost Explorer, and the QA stack deleted down to `DELETE_COMPLETE`. Recording evidence while working made writing the Workshop much faster at the end.
+For the Heartbeat test, the team paused the QA schedule and measured how long the alarm took to change state. I confirmed the ALARM and OK emails in a separate test. Recording each result made it easier to check the report later.

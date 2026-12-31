@@ -35,7 +35,7 @@ Thu thập dữ liệu mô hình CAMS qua Open-Meteo Air Quality API (miễn ph�
 |---|---|---|
 | Dữ liệu cập nhật đều | Lambda chạy phút thứ 5 mỗi giờ, ghi đủ 34 điểm | 218/218 lượt từ 14/12 21:05 đến 23/12 22:05 |
 | Có lịch sử để phân tích | Backfill 90 ngày, phân vùng theo `city`/`dt` | 3.060 phân vùng |
-| Truy vấn rẻ và an toàn | Mỗi truy vấn Athena quét dưới 10 MB | Truy vấn nặng nhất quét 8.250.144 byte |
+| Truy vấn rẻ và an toàn | Mỗi truy vấn Athena quét dưới 10 MiB | Truy vấn nặng nhất quét 8.250.144 byte |
 | Phát hiện pipeline ngừng | Heartbeat chuyển ALARM trong khoảng 2–3 giờ và gửi cảnh báo qua SNS | Alarm QA chuyển ALARM sau 2 giờ 15 phút 17 giây (T11). Email ALARM và OK được xác minh trong phép thử riêng (T12). |
 | Người xem biết số liệu cũ | Web cảnh báo khi dữ liệu quá 2 giờ | Kiểm tra ở ca T18, T19 |
 | Chi phí trong giới hạn | Dưới AWS Budget 10 USD/tháng | 0,184 USD luỹ kế tháng tại 23/12 |
@@ -65,7 +65,7 @@ Thu thập dữ liệu mô hình CAMS qua Open-Meteo Air Quality API (miễn ph�
 | Xử lý | AWS Lambda (Node.js 22, Arm64) | Mỗi giờ chỉ chạy vài giây, trả tiền theo lần chạy |
 | Lưu trữ | Amazon S3 (2 bucket) | Tách dữ liệu thô với website để phân quyền chặt hơn |
 | Danh mục dữ liệu | AWS Glue Data Catalog | Partition projection, không cần crawler |
-| Phân tích | Amazon Athena | SQL trực tiếp trên S3, giới hạn 10 MB mỗi truy vấn |
+| Phân tích | Amazon Athena | SQL trực tiếp trên S3, giới hạn 10 MiB mỗi truy vấn |
 | Phân phối web | Amazon CloudFront + OAC | Bucket web vẫn private, chỉ phục vụ HTTPS |
 | Giám sát | Amazon CloudWatch + SNS | Logs, metric EMF, alarm và email |
 | Hạ tầng dạng mã | AWS SAM / CloudFormation | Dựng lại và dọn dẹp lặp lại được |
@@ -83,7 +83,7 @@ Thu thập dữ liệu mô hình CAMS qua Open-Meteo Air Quality API (miễn ph�
 | Phase 3–5 | Backfill 90 ngày, Athena, CloudWatch, SNS | 7 truy vấn chạy được, alarm gửi email |
 | Phase 6 | Dashboard S3 + CloudFront | Chạy được trên mobile 375 px và desktop |
 | Phase 7 | Kiểm thử T01–T20, chạy liên tục 7 ngày, đối chiếu chi phí | Không lỗi nghiêm trọng, chi phí trong Budget |
-| Phase 8 | Workshop, video demo, báo cáo, dọn dẹp | Nộp hồ sơ, xoá sạch tài nguyên |
+| Phase 8 | Workshop, video demo, báo cáo, dọn dẹp | Báo cáo và video đã xuất bản. Stack QA đã dọn. |
 
 *Timeline thực tế*
 
@@ -95,9 +95,9 @@ Thu thập dữ liệu mô hình CAMS qua Open-Meteo Air Quality API (miễn ph�
 | 14/12 | Deploy stack `aqi-pipeline` tại Sydney, backfill 90 ngày | Phase 2–6: hai lượt liên tiếp đủ 34 điểm |
 | 15–17/12 | Kiểm thử trên stack QA. Ca T11 lộ lỗi alarm Heartbeat, sửa ngày 16/12, áp dụng lên production lúc 23:13 ngày 17/12 | T11 đạt |
 | 14–23/12 | Chạy liên tục trên production | 218/218 lượt, Phase 7 |
-| 23/12 | Đối chiếu Cost Explorer và Budget | 0,06514 USD cho 7 ngày đầu |
+| 23/12 | Đối chiếu Cost Explorer và Budget | 0,06514 USD trước credits cho toàn tài khoản trong kỳ 15–21/12 (UTC) |
 | 24–30/12 | Hồ sơ nghiệm thu, workshop, báo cáo cá nhân, demo | Phase 8 |
-| 31/12 | Nộp báo cáo, xoá stack production bằng `cleanup.mjs` | Kết thúc |
+| Sau khi chấm | Lưu báo cáo và video trước khi dọn stack production bằng `cleanup.mjs` | Nhóm thống nhất thời điểm thực hiện |
 
 Nhóm làm theo **lượt**: tại một thời điểm chỉ một thành viên được thao tác lên stack dùng chung. Người đang giữ lượt được ghi trong tài liệu trạng thái dự án. Tài khoản AWS dùng cho dự án là tài khoản của bạn cùng nhóm.
 
@@ -139,10 +139,8 @@ Lập bằng AWS Pricing Calculator (estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`
 
 *Nhận xét*
 
-+ Gần như toàn bộ dự toán là CloudWatch. Riêng dashboard đã là 3 USD, gần một nửa tổng. Phần xử lý dữ liệu (Lambda, S3, Athena, Scheduler) chưa tới 0,10 USD/tháng, đúng như kỳ vọng khi chọn serverless thay cho EC2.
-+ Thực tế thấp hơn dự toán khoảng 25 lần. Lý do chính nhiều khả năng là dự toán không trừ bậc miễn phí của CloudWatch (custom metric, alarm và dashboard đều có hạn mức miễn phí hằng tháng), trong khi đó lại là khoản lớn nhất.
-+ Số Cost Explorer là của cả tài khoản, gồm cả stack QA, nên chưa tách được riêng cho production.
-+ Muốn giảm chi phí khi hết Free Tier: bỏ CloudWatch dashboard trước (dùng trang web và alarm thay thế), giữ lại các alarm.
+ CloudWatch chiếm phần lớn dự toán Phase 0. Riêng dashboard có giá niêm yết 3 USD/tháng.
+ Dự toán 34 điểm gồm một đợt nạp lịch sử. Cost Explorer ghi nhận chi phí toàn tài khoản, gồm hoạt động QA và không gồm ngày nạp dữ liệu ban đầu. Hai số có phạm vi khác nhau nên chưa đủ căn cứ tính mức tiết kiệm của production.
 
 AWS Budget đặt 10 USD/tháng, cảnh báo ở 5 USD và 10 USD.
 

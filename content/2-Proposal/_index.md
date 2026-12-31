@@ -35,7 +35,7 @@ The data comes from an atmospheric model, not from ground stations. The dashboar
 |---|---|---|
 | Data updates on schedule | The Lambda runs at minute 5 of every hour and writes all 34 locations | 218/218 runs from 14 Dec 21:05 to 23 Dec 22:05 |
 | History to analyse | 90-day backfill partitioned by `city`/`dt` | 3,060 partitions |
-| Cheap, bounded queries | Each Athena query scans under 10 MB | The heaviest query scanned 8,250,144 bytes |
+| Cheap, bounded queries | Each Athena query scans under 10 MiB | The heaviest query scanned 8,250,144 bytes |
 | Detect a stopped pipeline | Heartbeat enters ALARM within about 2–3 hours and sends a notification via SNS | The QA alarm entered ALARM after 2 h 15 min 17 s (T11). ALARM and OK email delivery were verified separately (T12). |
 | Viewers know when data is old | The site warns when data is over 2 hours old | Checked in tests T18 and T19 |
 | Cost within limits | Below the USD 10/month AWS Budget | USD 0.184 month-to-date on 23 Dec |
@@ -65,7 +65,7 @@ The data comes from an atmospheric model, not from ground stations. The dashboar
 | Processing | AWS Lambda (Node.js 22, Arm64) | Runs a few seconds per hour, billed per run |
 | Storage | Amazon S3 (2 buckets) | Raw data and website kept apart for tighter permissions |
 | Data catalog | AWS Glue Data Catalog | Partition projection, no crawler |
-| Analytics | Amazon Athena | SQL directly on S3, capped at 10 MB per query |
+| Analytics | Amazon Athena | SQL directly on S3, capped at 10 MiB per query |
 | Web delivery | Amazon CloudFront + OAC | Web bucket stays private, HTTPS only |
 | Monitoring | Amazon CloudWatch + SNS | Logs, EMF metrics, alarms and email |
 | Infrastructure as code | AWS SAM / CloudFormation | Repeatable build and cleanup |
@@ -83,7 +83,7 @@ The data comes from an atmospheric model, not from ground stations. The dashboar
 | Phase 3–5 | 90-day backfill, Athena, CloudWatch, SNS | 7 queries run; alarms send email |
 | Phase 6 | S3 + CloudFront dashboard | Works on a 375 px phone and on desktop |
 | Phase 7 | Tests T01–T20, 7-day continuous run, cost reconciliation | No severe defects; cost within Budget |
-| Phase 8 | Workshop, demo video, report, cleanup | Records submitted; all resources removed |
+| Phase 8 | Workshop, demo video, report, cleanup | Report and video published. QA stack removed. |
 
 *Actual timeline*
 
@@ -95,9 +95,9 @@ The data comes from an atmospheric model, not from ground stations. The dashboar
 | 14 Dec | Deployed stack `aqi-pipeline` in Sydney, 90-day backfill | Phases 2–6: two consecutive runs with all 34 locations |
 | 15–17 Dec | Tests on a QA stack. T11 exposed the Heartbeat alarm bug, fixed on 16 Dec, rolled out to production at 23:13 on 17 Dec | T11 passes |
 | 14–23 Dec | Continuous production run | 218/218 runs, Phase 7 |
-| 23 Dec | Cost Explorer and Budget reconciliation | USD 0.06514 for the first 7 days |
+| 23 Dec | Cost Explorer and Budget reconciliation | USD 0.06514 before credits, across the account for 15–21 Dec (UTC) |
 | 24–30 Dec | Acceptance records, workshop, personal report, demo | Phase 8 |
-| 31 Dec | Submit the report, delete the production stack with `cleanup.mjs` | End |
+| After grading | Archive the report and video before removing the production stack with `cleanup.mjs` | The team will agree on the date |
 
 The team works in **turns**: only one member operates on the shared stack at a time, and the current holder is recorded in the project status document. The AWS account used for the project belongs to a teammate.
 
@@ -139,10 +139,8 @@ Built with AWS Pricing Calculator (estimate `FCAJ-AQI-Pipeline-Sydney-Phase-0`) 
 
 *Observations*
 
-+ Almost the whole estimate is CloudWatch; the dashboard alone is USD 3, nearly half the total. Data processing (Lambda, S3, Athena, Scheduler) is under USD 0.10/month, as expected from choosing serverless over EC2.
-+ The actual cost is about 25 times lower than the estimate. The main reason is most likely that the estimate ignores the CloudWatch free tier (custom metrics, alarms and dashboards each have a monthly free allowance), and CloudWatch is the largest line.
-+ Cost Explorer covers the whole account, QA stack included, so production cannot yet be separated.
-+ To cut cost once the free tier no longer applies: drop the CloudWatch dashboard first (the website and alarms cover it) and keep the alarms.
++ CloudWatch accounts for most of the Phase 0 estimate. The dashboard alone has a list price of USD 3/month.
++ The 34-location estimate includes one historical backfill. Cost Explorer covers the entire account, includes QA activity and excludes the initial backfill day. These figures cover different scopes and cannot establish production savings.
 
 The AWS Budget is USD 10/month with alerts at USD 5 and USD 10.
 

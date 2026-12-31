@@ -11,7 +11,7 @@ Bản duyệt gồm báo cáo VI/EN, nhật ký theo ngày và minh chứng đ�
 | Sự kiện | Hai buổi 12/12 và 19/12 ở tầng 26 Bitexco đều có ảnh check-in trong mục Sự kiện của cả hai ngôn ngữ. |
 | Blog | Cả ba bài trong AWS Study Group VN có link, ngày đăng 26/12/2026 và ảnh chụp bài gốc trong mục Blog của bản Việt và bản Anh. |
 | Tự đánh giá và góp ý | Đã hoàn thành tám tiêu chí kèm minh chứng, mức hài lòng 10/10 và góp ý về mẫu biên bản kiểm thử và ảnh Console. |
-| Workshop | Hai ngôn ngữ có 11 chương. Đã có ảnh cho 20 mục trong danh sách. Dự toán Phase 0 có bản xuất AWS Calculator. Mục 5.9 ghi nhận stack QA ở trạng thái DELETE_COMPLETE. Nhóm sẽ thống nhất thời điểm dọn production sau khi chấm. Sơ đồ nộp cần nhóm xác nhận. |
+| Workshop | Hai ngôn ngữ có 11 chương. Đã có ảnh cho 20 mục trong danh sách. Dự toán Phase 0 có bản xuất AWS Pricing Calculator. Mục 5.9 ghi nhận stack QA ở trạng thái `DELETE_COMPLETE`. Nhóm sẽ thống nhất thời điểm dọn production sau khi chấm. Sơ đồ khớp với bản trong repo dự án. |
 
 Danh sách ảnh và đường dẫn đặt tệp ở [SCREENSHOTS.md](SCREENSHOTS.md). Phân công và trạng thái nhóm nằm trên [Task Board](https://github.com/thiujt/AWS-Project/blob/74e0e289eb95a450b10724e4b44c9e4d4aeff4c9/air-quality-pipeline/docs/TASK-BOARD.md).
 

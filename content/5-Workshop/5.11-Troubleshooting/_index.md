@@ -23,7 +23,7 @@ pre : " <b> 5.11. </b> "
 | Workshop commands fail with syntax errors on Windows | Are you in PowerShell or cmd? | Use **Git Bash** |
 | `sam deploy` hits the wrong account or an expired login | `aws sts get-caller-identity --profile fcaj-workshop` | Sign in again with `aws login`; check Region `ap-southeast-2` |
 | No alert emails arrive | SNS → Subscriptions | Click the confirmation link in the first email (status must be `Confirmed`) |
-| An Athena query is cancelled for scanning too much | Does the SQL filter on `city` and `dt`? | Add partition filters; the 10 MB workgroup cap is deliberate |
+| An Athena query is cancelled for scanning too much | Does the SQL filter on `city` and `dt`? | Add partition filters; the 10 MiB workgroup cap is deliberate |
 | The dashboard shows the "stale data" banner | Is the Scheduler Enabled? Check the latest Lambda log | Fix the error in the log, then trigger one `hourly` run by hand (page 5.4, step 3) |
 | The UI change is deployed but the browser shows the old one | The `Cache-Control` header on `app.js` | Rerun `deploy-web.mjs` (it invalidates) and wait about a minute |
 | Stack deletion fails because a bucket is not empty | Did a Lambda run write files during deletion? | Use `cleanup.mjs` rather than deleting by hand: it stops the Lambda first, empties the buckets, and on failure empties them again and retries once |

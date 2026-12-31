@@ -20,7 +20,7 @@ Nguồn dữ liệu là [Open-Meteo Air Quality API](https://open-meteo.com/en/d
 
 ![Kiến trúc hệ thống 34 điểm tại Sydney](/images/5-Workshop/5.1-Workshop-overview/architecture.png)
 
-Đây là sơ đồ kỹ thuật dùng để giải thích hệ thống đang chạy. Nhóm còn cần chốt bản sơ đồ dùng để nộp FCAJ. [Tệp draw.io](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [XML kỹ thuật](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
+Sơ đồ này khớp với bản trong repo dự án của nhóm. [Tệp draw.io](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [Bản xuất XML](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
 
 | Bước | Diễn ra ở đâu | Việc xảy ra |
 |---|---|---|
@@ -41,7 +41,7 @@ raw/air_quality/city=hanoi/dt=2026-12-21/data.jsonl
 data/dashboard.json                                    ← web bucket, ghi đè mỗi giờ
 ```
 
-Mỗi lượt chạy ghi đè **cả ngày** thay vì nối thêm một dòng. Chạy lại bao nhiêu lần cũng không bị trùng dữ liệu. Nếu một giờ bị lỡ, lượt sau tự lấp chỗ trống. Cách đặt tên `city=`/`dt=` để Athena dùng partition projection ở trang 5.6.
+Mỗi lượt chạy ghi đè **cả ngày** thay vì nối thêm một dòng. Lượt sau có thể lấp giờ bị thiếu nếu Open-Meteo trả dữ liệu cho giờ đó và ngày đó còn nằm trong khoảng thu thập. Xem [cách Athena dùng hai phân vùng `city` và `dt`](../5.6-athena/).
 
 #### Vai trò của tôi trong dự án
 

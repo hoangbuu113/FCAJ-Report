@@ -81,7 +81,7 @@ Region **Asia Pacific (Sydney)**. Ẩn Account ID và thông tin liên hệ khi 
 |---|---|
 | Serverless, trả theo lượt dùng | Lambda chỉ chạy vài giây mỗi giờ; không có EC2 hay database chạy không tải |
 | Lambda Arm64 (Graviton) | Đơn giá theo GB-giây thấp hơn x86 |
-| Athena giới hạn 10 MB mỗi truy vấn, dữ liệu phân vùng theo `city`/`dt` | Truy vấn chỉ đọc đúng phân vùng cần, không thể lỡ tay quét lớn |
+| Athena giới hạn 10 MiB mỗi truy vấn, dữ liệu phân vùng theo `city`/`dt` | Truy vấn chỉ đọc đúng phân vùng cần, không thể lỡ tay quét lớn |
 | S3 Lifecycle: kết quả Athena tự xoá sau 7 ngày | Không tích tụ tệp kết quả |
 | CloudWatch Logs giữ 14 ngày | Không trả tiền lưu log cũ |
 | CloudFront `PriceClass_200`, cache `dashboard.json` 300 giây | Có edge châu Á mà không dùng nhóm giá đắt nhất; ít request về S3 |
@@ -99,7 +99,7 @@ Nếu cần cắt thêm khi hết Free Tier: bỏ CloudWatch dashboard (3 USD/th
 | S3 private | Block Public Access, SSE-S3, `BucketOwnerEnforced`, policy từ chối request không dùng TLS |
 | Web | CloudFront OAC, chỉ HTTPS, CSP `default-src 'self'`, HSTS, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` |
 | Mạng | Không dùng VPC: không có máy chủ hay database cần mạng riêng. Lambda chỉ gọi ra Open-Meteo qua HTTPS; không tài nguyên nào nhận kết nối trực tiếp từ Internet ngoài CloudFront |
-| Chặn chi phí bất ngờ | Budget, Athena 10 MB/truy vấn, log 14 ngày, kết quả Athena 7 ngày |
+| Chặn chi phí bất ngờ | Budget, Athena 10 MiB/truy vấn, log 14 ngày, kết quả Athena 7 ngày |
 
 #### Đối chiếu Well-Architected
 

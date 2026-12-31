@@ -17,7 +17,7 @@ Table `aqi_db.air_quality_hourly` uses **partition projection**: Athena derives 
 Select workgroup **`aqi-pipeline-wg`** in the Query editor:
 
 + Results always go to `athena-results/` in the data bucket, encrypted with SSE-S3 and deleted after 7 days.
-+ **Each query may scan at most 10 MB.** Above that Athena cancels the query, so nobody can scan the whole bucket by accident.
++ **Each query may scan at most 10 MiB (10,485,760 bytes).** Above that Athena cancels the query, so nobody can scan the whole bucket by accident.
 
 ![Workgroup and table](/images/5-Workshop/5.5-Query-with-Athena/workgroup.png)
 
@@ -39,7 +39,7 @@ The files are in `athena/queries/`:
 
 ![Q5 result](/images/5-Workshop/5.5-Query-with-Athena/q5.png)
 
-#### Staying under 10 MB
+#### Staying under 10 MiB
 
 On AWS, Q2 and Q3 each scanned **8,250,144 bytes**, under the cap. With 34 locations × 90 days, Q4–Q6 read about 24 MB and are cancelled. Run them in groups of up to 8 locations and combine the results:
 
@@ -62,7 +62,7 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account
 
 {{< console file="5.6-athena-query.png" alt="Q6 run shown in the AWS Console · Completed, 184 rows, 1.39 MB scanned as displayed by Athena" >}}
 
-2. **Athena → Workgroups** → the project workgroup: the 10 MB per-query scan limit.
+2. **Athena → Workgroups** → the project workgroup: the 10 MiB per-query scan limit.
 
 {{< console file="5.6-athena-workgroup.png" alt="Athena Execution controls for aqi-pipeline-wg show a Data scanned limit of 10 MB per query" >}}
 

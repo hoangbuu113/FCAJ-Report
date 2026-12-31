@@ -20,7 +20,7 @@ The source is the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/ai
 
 ![Architecture of the 34-location system in Sydney](/images/5-Workshop/5.1-Workshop-overview/architecture.png)
 
-This technical diagram explains the deployed system. The team still needs to confirm the version for FCAJ submission. [Draw.io file](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [Technical XML](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
+This diagram matches the architecture in the team repository. [Draw.io file](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [XML export](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
 
 | Step | Where | What happens |
 |---|---|---|
@@ -41,7 +41,7 @@ raw/air_quality/city=hanoi/dt=2026-12-21/data.jsonl
 data/dashboard.json                                    ← web bucket, overwritten hourly
 ```
 
-Each run rewrites **whole days** instead of appending one line. Reruns never create duplicates, and a missed hour is filled by the next run. The `city=`/`dt=` naming lets Athena use partition projection (chapter 5.6).
+Each run rewrites **whole days** instead of appending one line. A later run can fill a missed hour if Open-Meteo returns it and the date is still in the ingest window. See [how Athena uses the `city` and `dt` partitions](../5.6-athena/).
 
 #### My role in the project
 

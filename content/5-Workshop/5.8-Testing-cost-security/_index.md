@@ -81,7 +81,7 @@ Region **Asia Pacific (Sydney)**. Screenshots from the team AWS account, Account
 |---|---|
 | Serverless, pay per use | The Lambda runs a few seconds per hour; no idle EC2 or database |
 | Lambda on Arm64 (Graviton) | Lower price per GB-second than x86 |
-| Athena 10 MB per-query cap, data partitioned by `city`/`dt` | Queries read only the partitions they need; no accidental large scans |
+| Athena 10 MiB per-query cap, data partitioned by `city`/`dt` | Queries read only the partitions they need; no accidental large scans |
 | S3 Lifecycle: Athena results expire after 7 days | Result files do not pile up |
 | CloudWatch Logs kept for 14 days | No paying to store old logs |
 | CloudFront `PriceClass_200`, `dashboard.json` cached 300 seconds | Asian edges without the most expensive price class; fewer requests to S3 |
@@ -99,7 +99,7 @@ To cut further once the free tier no longer applies: drop the CloudWatch dashboa
 | Private S3 | Block Public Access, SSE-S3, `BucketOwnerEnforced`, a policy that denies non-TLS requests |
 | Web | CloudFront OAC, HTTPS only, CSP `default-src 'self'`, HSTS, `X-Frame-Options`, `X-Content-Type-Options`, `Referrer-Policy` |
 | Network | No VPC: there is no server or database that needs a private network. The Lambda only calls out to Open-Meteo over HTTPS; nothing accepts inbound Internet traffic except CloudFront |
-| No surprise bills | Budget, Athena 10 MB per query, 14-day logs, 7-day Athena results |
+| No surprise bills | Budget, Athena 10 MiB per query, 14-day logs, 7-day Athena results |
 
 #### Well-Architected mapping
 

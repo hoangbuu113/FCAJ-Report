@@ -17,7 +17,7 @@ Bảng `aqi_db.air_quality_hourly` khai báo **partition projection**: Athena t�
 Chọn workgroup **`aqi-pipeline-wg`** trong Query editor:
 
 + Kết quả luôn ghi vào `athena-results/` của data bucket, mã hoá SSE-S3, tự xoá sau 7 ngày.
-+ **Mỗi truy vấn quét tối đa 10 MB.** Vượt mức này Athena huỷ truy vấn, nên không thể vô tình quét cả bucket.
++ **Mỗi truy vấn quét tối đa 10 MiB (10.485.760 byte).** Vượt mức này Athena huỷ truy vấn, nên không thể vô tình quét cả bucket.
 
 ![Workgroup và bảng](/images/5-Workshop/5.5-Query-with-Athena/workgroup.png)
 
@@ -39,7 +39,7 @@ Các tệp nằm trong `athena/queries/`:
 
 ![Kết quả Q5](/images/5-Workshop/5.5-Query-with-Athena/q5.png)
 
-#### Chạy được dưới giới hạn 10 MB
+#### Chạy được dưới giới hạn 10 MiB
 
 Trên AWS, Q2 và Q3 mỗi câu quét **8.250.144 byte**, nằm dưới giới hạn. Với 34 điểm × 90 ngày, Q4–Q6 đọc khoảng 24 MB nên bị huỷ. Cách xử lý là chạy theo nhóm tối đa 8 điểm rồi ghép kết quả:
 
@@ -62,7 +62,7 @@ Region **Asia Pacific (Sydney)**. Ẩn Account ID và thông tin liên hệ khi 
 
 {{< console file="5.6-athena-query.png" alt="Kết quả lần chạy Q6 trong ảnh Console · Completed, 184 dòng, Athena hiển thị 1,39 MB dữ liệu quét" >}}
 
-2. **Athena → Workgroups** → workgroup của dự án: giới hạn dữ liệu quét 10 MB mỗi truy vấn.
+2. **Athena → Workgroups** → workgroup của dự án: giới hạn dữ liệu quét 10 MiB mỗi truy vấn.
 
 {{< console file="5.6-athena-workgroup.png" alt="Athena Execution controls của aqi-pipeline-wg hiển thị Data scanned limit ở mức 10 MB mỗi truy vấn" >}}
 
