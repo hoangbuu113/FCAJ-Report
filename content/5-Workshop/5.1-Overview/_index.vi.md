@@ -22,6 +22,12 @@ Nguồn dữ liệu là [Open-Meteo Air Quality API](https://open-meteo.com/en/d
 
 Sơ đồ này khớp với bản trong repo dự án của nhóm. [Tệp draw.io](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [Bản xuất XML](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
 
+##### Kiểm tra trên AWS Console
+
+Mở tab **Resources** của stack `aqi-pipeline` tại Sydney để đối chiếu các thành phần trong sơ đồ với tài nguyên đã triển khai.
+
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation liệt kê 26 tài nguyên của stack aqi-pipeline, trong đó có AWS Glue, SNS, CloudWatch, Athena, S3 và Lambda." >}}
+
 | Bước | Diễn ra ở đâu | Việc xảy ra |
 |---|---|---|
 | ① | EventBridge Scheduler | Phút 05 mỗi giờ (giờ Việt Nam) gọi Lambda với `{"mode":"hourly"}` |

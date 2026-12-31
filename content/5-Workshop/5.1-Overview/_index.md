@@ -22,6 +22,12 @@ The source is the [Open-Meteo Air Quality API](https://open-meteo.com/en/docs/ai
 
 This diagram matches the architecture in the team repository. [Draw.io file](/images/5-Workshop/5.1-Workshop-overview/architecture.drawio) · [XML export](/images/5-Workshop/5.1-Workshop-overview/architecture.xml)
 
+##### AWS Console verification
+
+Open **Resources** for the `aqi-pipeline` stack in Sydney to compare the architecture diagram with the deployed resources.
+
+{{< console file="5.3-cfn-resources.png" alt="CloudFormation lists 26 resources in the aqi-pipeline stack, including AWS Glue, SNS, CloudWatch, Athena, S3 and Lambda." >}}
+
 | Step | Where | What happens |
 |---|---|---|
 | ① | EventBridge Scheduler | At minute 05 of every hour (Vietnam time) it invokes Lambda with `{"mode":"hourly"}` |

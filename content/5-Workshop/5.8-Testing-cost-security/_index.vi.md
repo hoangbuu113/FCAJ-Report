@@ -53,7 +53,7 @@ Dữ liệu thô kiểm tra trên S3 (trang 5.4) và bằng truy vấn Athena (t
 
 ![Dự toán Phase 0 từ bản xuất AWS Pricing Calculator](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
 
-[Bản xuất JSON của dự toán Phase 0](https://github.com/hoangbuu113/FCAJ-Report/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
+[Bản xuất JSON của dự toán Phase 0](https://github.com/hoangbuu113/FCAJ-Workshop/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
 
 | | Giá trị |
 |---|---:|

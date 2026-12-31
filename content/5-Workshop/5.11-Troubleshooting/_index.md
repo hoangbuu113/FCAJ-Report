@@ -16,6 +16,12 @@ pre : " <b> 5.11. </b> "
 | 21 Dec | At the 7-day milestone the site still served the old UI | The fix sat on a separate branch, not merged or deployed | Merged the branches into `integration/phase-7` and reran the tests. The same day (21 Dec) a teammate updated the JS/CSS in production and checked that the SHA-256 of the files served by CloudFront matched commit `3dfdf47` |
 | 21 Dec | Merge conflict in `PHASE-6-7-CHECKLIST.md` | Two people edited the same acceptance document | Kept the text of the member who had just verified on AWS and added a note about the undeployed part |
 
+#### AWS Console verification
+
+After deploying the T11 fix, open **CloudWatch → Alarms → aqi-pipeline-heartbeat → Details** to compare the metric expression and evaluation period with the table above.
+
+{{< console file="5.7-heartbeat-details.png" alt="CloudWatch shows the updated Heartbeat rule with FILL(age, 181) and nine consecutive 15-minute periods." >}}
+
 #### Common problems when rebuilding the workshop
 
 | Symptom | Check | Fix |

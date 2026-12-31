@@ -1,15 +1,20 @@
 ---
-title: "Báo cáo thực tập"
+title: "Vietnam Air Quality Pipeline on AWS"
 date: 2026-12-25
 weight: 1
 chapter: false
 ---
 
+# Vietnam Air Quality Pipeline on AWS
+
 ## Thông tin sinh viên
+
+{{< student-portrait "Ảnh đại diện của Lâm Hoàng Bửu" >}}
 
 | Mục | Thông tin |
 |---|---|
 | Họ và tên | Lâm Hoàng Bửu |
+| Mã số sinh viên | GCS220552 |
 | Email | [hoangbuu1010@gmail.com](mailto:hoangbuu1010@gmail.com) |
 | Số điện thoại | [0931804593](tel:+84931804593) |
 | Trường | Greenwich University |
@@ -19,7 +24,7 @@ chapter: false
 | Nhóm | nice |
 | Thời gian thực tập | 14/10/2026 – 31/12/2026 |
 | GitHub | [hoangbuu113](https://github.com/hoangbuu113) |
-| Xuất bản báo cáo | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Report/actions) |
+| Xuất bản Workshop | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Workshop/actions) |
 
 ## Dự án cuối kỳ
 

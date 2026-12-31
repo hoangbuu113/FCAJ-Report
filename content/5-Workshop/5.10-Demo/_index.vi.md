@@ -14,6 +14,12 @@ Stack production `aqi-pipeline` triển khai tại Sydney ngày 14/12/2026 để
 
 ![Dashboard trên CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
+#### Kiểm tra trên AWS Console
+
+Trong tab **Outputs** của stack `aqi-pipeline`, mở giá trị `WebsiteUrl` để kiểm tra địa chỉ demo.
+
+{{< console file="5.3-cfn-outputs.png" alt="Tab Outputs trong AWS CloudFormation hiển thị WebsiteUrl của dashboard trên CloudFront." >}}
+
 #### Kịch bản demo (khoảng 3 phút)
 
 | Bước | Thao tác | Điều cần thấy |

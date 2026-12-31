@@ -14,6 +14,12 @@ The production stack `aqi-pipeline` was deployed in Sydney on 14 December 2026 f
 
 ![Dashboard on CloudFront](/images/5-Workshop/5.4-Publish-and-load-data/dashboard.png)
 
+#### AWS Console verification
+
+Open the `WebsiteUrl` value in the **Outputs** tab of the `aqi-pipeline` stack to check the demo URL.
+
+{{< console file="5.3-cfn-outputs.png" alt="The AWS CloudFormation Outputs tab shows the CloudFront dashboard WebsiteUrl." >}}
+
 #### Demo script (about 3 minutes)
 
 | Step | Action | What you should see |

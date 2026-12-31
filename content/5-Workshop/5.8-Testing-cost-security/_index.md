@@ -53,7 +53,7 @@ Raw data is checked in S3 (page 5.4) and with Athena queries (page 5.6). Logs an
 
 ![Phase 0 estimate from the AWS Pricing Calculator export](/images/5-Workshop/5.7-Cost-and-security/pricing-calculator.png)
 
-[Phase 0 estimate JSON export](https://github.com/hoangbuu113/FCAJ-Report/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
+[Phase 0 estimate JSON export](https://github.com/hoangbuu113/FCAJ-Workshop/blob/ea7032175df2d4418e573cdff1b1c6d285332bf9/evidence/phase-0-calculator.json)
 
 | | Value |
 |---|---:|

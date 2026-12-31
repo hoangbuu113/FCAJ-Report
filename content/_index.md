@@ -1,15 +1,20 @@
 ---
-title: "Internship Report"
+title: "Vietnam Air Quality Pipeline on AWS"
 date: 2026-12-25
 weight: 1
 chapter: false
 ---
 
+# Vietnam Air Quality Pipeline on AWS
+
 ## Student information
+
+{{< student-portrait "Portrait of Lâm Hoàng Bửu" >}}
 
 | Field | Details |
 |---|---|
 | Full name | Lâm Hoàng Bửu |
+| Student ID | GCS220552 |
 | Email | [hoangbuu1010@gmail.com](mailto:hoangbuu1010@gmail.com) |
 | Phone | [0931804593](tel:+84931804593) |
 | University | Greenwich University |
@@ -19,7 +24,7 @@ chapter: false
 | Team | nice |
 | Internship period | 14 October – 31 December 2026 |
 | GitHub | [hoangbuu113](https://github.com/hoangbuu113) |
-| Report publishing | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Report/actions) |
+| Workshop publishing | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Workshop/actions) |
 
 ## Final project
 

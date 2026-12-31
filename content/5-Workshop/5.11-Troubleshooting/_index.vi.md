@@ -16,6 +16,12 @@ pre : " <b> 5.11. </b> "
 | 21/12 | Mốc chạy liên tục 7 ngày: site vẫn chạy bản giao diện cũ | Bản sửa nằm trên nhánh riêng, chưa được gộp và deploy | Gộp các nhánh vào `integration/phase-7`, chạy lại bộ test. Ngay trong ngày 21/12, bạn cùng nhóm cập nhật JS/CSS trên production và đối chiếu SHA-256 các tệp từ CloudFront khớp commit `3dfdf47` |
 | 21/12 | Xung đột khi gộp `PHASE-6-7-CHECKLIST.md` | Hai người cùng sửa một tài liệu nghiệm thu | Giữ nội dung của người vừa kiểm chứng trên AWS, thêm ghi chú về phần chưa deploy |
 
+#### Kiểm tra trên AWS Console
+
+Sau khi triển khai bản sửa T11, mở **CloudWatch → Alarms → aqi-pipeline-heartbeat → Details** để đối chiếu biểu thức và chu kỳ đánh giá với bảng trên.
+
+{{< console file="5.7-heartbeat-details.png" alt="CloudWatch hiển thị cấu hình Heartbeat sau khi sửa, với FILL(age, 181) và ngưỡng 9 kỳ liên tiếp, mỗi kỳ 15 phút." >}}
+
 #### Lỗi thường gặp khi tự làm lại workshop
 
 | Hiện tượng | Kiểm tra | Cách xử lý |
