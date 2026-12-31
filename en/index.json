@@ -18,7 +18,7 @@
 	"title": "Worklog",
 	"tags": [],
 	"description": "",
-	"content": "The FCAJ Portal calendar shows nine dates marked Completed and two marked Checked In. See the Events section for the two sessions on 12 and 19 December. Each week\u0026rsquo;s project milestones link to the relevant records.\nWeek FCAJ Portal calendar (2026) Topic 1 14 Oct · Completed Hourly data flow 2 22 Oct · Completed Permissions for scheduled tasks 3 27 Oct · Completed Estimating cost from scheduled runs 4 — Checking completeness with Athena 5 10 Nov · Completed Daily storage and safe retries 6 — Monitoring runs and data age 7 27 Nov · Completed Investigating stale dashboard readings 8 2 Dec, 4 Dec · Completed Preparing and handing off Phase 1 9 8 Dec · Completed Expanding to 34 locations 10 19 Dec · Checked In Sydney deployment and alert verification 11 24 Dec · Completed Dashboard performance and report handoff 12 31 Dec · Checked In Final report review and submission "
+	"content": "Week 1 · Hourly data flow\nWeek 2 · Permissions for scheduled tasks\nWeek 3 · Estimating cost from scheduled runs\nWeek 4 · Checking completeness with Athena\nWeek 5 · Daily storage and safe retries\nWeek 6 · Monitoring runs and data age\nWeek 7 · Investigating stale dashboard readings\nWeek 8 · Preparing and handing off Phase 1\nWeek 9 · Expanding to 34 locations\nWeek 10 · Sydney deployment and alert verification\nWeek 11 · Dashboard performance and report handoff\nWeek 12 · Final report review and submission\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/en/5-workshop/5.1-overview/",

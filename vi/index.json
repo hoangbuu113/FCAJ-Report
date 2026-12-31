@@ -4,7 +4,7 @@
 	"title": "Nhật ký công việc",
 	"tags": [],
 	"description": "",
-	"content": "Theo lịch FCAJ Portal, có 9 ngày Completed và 2 ngày Checked In. Hai sự kiện ngày 12/12 và 19/12 có minh chứng tại mục Sự kiện. Các mốc triển khai và kiểm thử của dự án có nguồn đối chiếu trong từng tuần.\nTuần Lịch FCAJ Portal (2026) Chủ đề 1 14/10 · Completed Luồng dữ liệu theo giờ 2 22/10 · Completed Phân quyền cho tác vụ theo lịch 3 27/10 · Completed Dự toán từ số lượt chạy 4 — Kiểm tra tính đầy đủ với Athena 5 10/11 · Completed Tổ chức dữ liệu ngày và chạy lại 6 — Theo dõi lượt chạy và tuổi dữ liệu 7 27/11 · Completed Kiểm tra dữ liệu cũ trên dashboard 8 02/12, 04/12 · Completed Chuẩn bị và bàn giao Phase 1 9 08/12 · Completed Mở rộng lên 34 điểm 10 19/12 · Checked In Triển khai Sydney và kiểm thử cảnh báo 11 24/12 · Completed Tối ưu web và bàn giao báo cáo 12 31/12 · Checked In Rà soát và nộp báo cáo "
+	"content": "Tuần 1 · Luồng dữ liệu theo giờ\nTuần 2 · Phân quyền cho tác vụ theo lịch\nTuần 3 · Dự toán từ số lượt chạy\nTuần 4 · Kiểm tra tính đầy đủ với Athena\nTuần 5 · Tổ chức dữ liệu ngày và chạy lại\nTuần 6 · Theo dõi lượt chạy và tuổi dữ liệu\nTuần 7 · Kiểm tra dữ liệu cũ trên dashboard\nTuần 8 · Chuẩn bị và bàn giao Phase 1\nTuần 9 · Mở rộng lên 34 điểm\nTuần 10 · Triển khai Sydney và kiểm thử cảnh báo\nTuần 11 · Tối ưu web và bàn giao báo cáo\nTuần 12 · Rà soát và nộp báo cáo\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Workshop/vi/1-worklog/1.1-week1/",
