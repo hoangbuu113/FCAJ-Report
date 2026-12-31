@@ -4,7 +4,7 @@
 	"title": "Internship Report",
 	"tags": [],
 	"description": "",
-	"content": "Student information Field Details Full name Lâm Hoàng Bửu University Greenwich University Major Information Technology Host organisation AWS First Cloud AI Journey (FCAJ) Internship role Frontend Developer Team nice Internship period 14 October – 31 December 2026 GitHub hoangbuu113 Final project Team nice built an hourly air quality dashboard for 34 representative locations in Vietnam. It runs in Sydney, stores Open-Meteo CAMS data in S3 and serves the dashboard through CloudFront.\nMy role focused on the frontend. I requested changes to the navigation, logo and stale-data notice, and approved the updated dashboard for publication. On AWS, I held the deployment turn, approved infrastructure changes and confirmed receipt of both the ALARM and OK test emails. The Worklog links to the project records and commits.\nDashboard · Watch the silent demo on Google Drive · Source\nContents Worklog Proposal Blog Events Workshop Self-evaluation Sharing and Feedback "
+	"content": "Student information Field Details Full name Lâm Hoàng Bửu Email hoangbuu1010@gmail.com Phone 0931804593 University Greenwich University Major Information Technology Host organisation AWS First Cloud AI Journey (FCAJ) Internship role Frontend Developer Team nice Internship period 14 October – 31 December 2026 GitHub hoangbuu113 Report publishing GitHub Actions Final project Team nice built an hourly air quality dashboard for 34 representative locations in Vietnam. It runs in Sydney, stores Open-Meteo CAMS data in S3 and serves the dashboard through CloudFront.\nMy role focused on the frontend. I requested changes to the navigation, logo and stale-data notice, and approved the updated dashboard for publication. On AWS, I held the deployment turn, approved infrastructure changes and confirmed receipt of both the ALARM and OK test emails. The Worklog links to the project records and commits.\nDashboard · Watch the silent demo on Google Drive · Source\nContents Worklog Proposal Blog Events Workshop Self-evaluation Sharing and Feedback "
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Report/en/1-worklog/1.1-week1/",
@@ -249,7 +249,7 @@
 	"title": "Week 12 · Final report review and submission",
 	"tags": [],
 	"description": "",
-	"content": "28 Dec 2026 – 31 Dec 2026\n30 December 2026 · Booking registered I registered for 30 December to review the final report and submit it through the FCAJ Portal. Before submitting, I plan to check the Vietnamese and English versions, the supporting evidence and the Workshop link.\nFCAJ Workshop submission guide\n"
+	"content": "28 Dec 2026 – 31 Dec 2026\n31 December 2026 · Review before submission On 31 December, I plan to check both language versions, the supporting evidence and the Workshop link before submitting the final report through the FCAJ Portal.\nFCAJ Workshop submission guide\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Report/en/categories/",

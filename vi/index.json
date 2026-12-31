@@ -4,7 +4,7 @@
 	"title": "Báo cáo thực tập",
 	"tags": [],
 	"description": "",
-	"content": "Thông tin sinh viên Mục Thông tin Họ và tên Lâm Hoàng Bửu Trường Greenwich University Ngành Công nghệ thông tin Đơn vị thực tập AWS First Cloud AI Journey (FCAJ) Vị trí thực tập Frontend Developer Nhóm nice Thời gian thực tập 14/10/2026 – 31/12/2026 GitHub hoangbuu113 Dự án cuối kỳ Nhóm nice xây dựng dashboard chất lượng không khí theo giờ cho 34 điểm đại diện tại Việt Nam. Hệ thống chạy tại Sydney, lưu dữ liệu CAMS từ Open-Meteo trên S3 và phục vụ dashboard qua CloudFront.\nVới vai trò Frontend Developer, mình đề xuất sửa thanh điều hướng, biểu tượng và cách hiển thị cảnh báo dữ liệu cũ, rồi duyệt bản cập nhật dashboard. Trên AWS, mình giữ lượt triển khai, duyệt các thay đổi hạ tầng và xác nhận đã nhận đủ hai email thử ALARM và OK. Các trang Worklog dẫn đến biên bản và commit của dự án.\nDashboard · Xem video demo không tiếng trên Google Drive · Mã nguồn\nNội dung báo cáo Nhật ký công việc Bản đề xuất Blog Sự kiện Workshop Tự đánh giá Chia sẻ và góp ý "
+	"content": "Thông tin sinh viên Mục Thông tin Họ và tên Lâm Hoàng Bửu Email hoangbuu1010@gmail.com Số điện thoại 0931804593 Trường Greenwich University Ngành Công nghệ thông tin Đơn vị thực tập AWS First Cloud AI Journey (FCAJ) Vị trí thực tập Frontend Developer Nhóm nice Thời gian thực tập 14/10/2026 – 31/12/2026 GitHub hoangbuu113 Xuất bản báo cáo GitHub Actions Dự án cuối kỳ Nhóm nice xây dựng dashboard chất lượng không khí theo giờ cho 34 điểm đại diện tại Việt Nam. Hệ thống chạy tại Sydney, lưu dữ liệu CAMS từ Open-Meteo trên S3 và phục vụ dashboard qua CloudFront.\nVới vai trò Frontend Developer, mình đề xuất sửa thanh điều hướng, biểu tượng và cách hiển thị cảnh báo dữ liệu cũ, rồi duyệt bản cập nhật dashboard. Trên AWS, mình giữ lượt triển khai, duyệt các thay đổi hạ tầng và xác nhận đã nhận đủ hai email thử ALARM và OK. Các trang Worklog dẫn đến biên bản và commit của dự án.\nDashboard · Xem video demo không tiếng trên Google Drive · Mã nguồn\nNội dung báo cáo Nhật ký công việc Bản đề xuất Blog Sự kiện Workshop Tự đánh giá Chia sẻ và góp ý "
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Report/vi/1-worklog/",
@@ -249,7 +249,7 @@
 	"title": "Tuần 12 · Rà soát và nộp báo cáo",
 	"tags": [],
 	"description": "",
-	"content": "28/12/2026 – 31/12/2026\nNgày 30/12/2026 · Đã đăng ký lịch Mình đã đăng ký lịch ngày 30/12 để rà lại báo cáo cuối kỳ và nộp qua FCAJ Portal. Trong buổi này, mình dự kiến kiểm tra hai bản tiếng Việt và tiếng Anh, các minh chứng và đường dẫn Workshop trước khi nộp.\nHướng dẫn nộp Workshop của FCAJ\n"
+	"content": "28/12/2026 – 31/12/2026\nNgày 31/12/2026 · Kiểm tra trước khi nộp Ngày 31/12, mình dự kiến rà lại bản tiếng Việt, bản tiếng Anh, các minh chứng và đường dẫn Workshop trước khi nộp báo cáo cuối kỳ qua FCAJ Portal.\nHướng dẫn nộp Workshop của FCAJ\n"
 },
 {
 	"uri": "https://hoangbuu113.github.io/FCAJ-Report/vi/categories/",
