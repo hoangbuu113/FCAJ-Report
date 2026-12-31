@@ -8,8 +8,8 @@ pre: " <b> 1.12. </b> "
 
 **28 Dec 2026 – 31 Dec 2026**
 
-## 31 December 2026 · Review before submission
+## 31 December 2026 · Report review at the office
 
-On 31 December, I plan to check both language versions, the supporting evidence and the Workshop link before submitting the final report through the FCAJ Portal.
+I went to the office on 31 December and the FCAJ Portal calendar shows **Checked In**. I reviewed both language versions, the evidence photos and the Workshop link in preparation for submission.
 
 [FCAJ Workshop submission guide](https://hcm-rules.awsfcaj.com/instructions/workshop)

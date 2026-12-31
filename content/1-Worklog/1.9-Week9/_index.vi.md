@@ -20,4 +20,4 @@ Mình chọn phạm vi 34 tỉnh, thành, mỗi nơi một điểm đại diện
 
 **Tham gia sự kiện**
 
-[Nội dung workshop và ảnh check-in](../../4-eventparticipated/4.1-event1/)
+[Nội dung workshop và ảnh tham dự](../../4-eventparticipated/4.1-event1/)

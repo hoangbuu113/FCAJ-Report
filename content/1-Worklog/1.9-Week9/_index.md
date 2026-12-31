@@ -20,4 +20,4 @@ I chose one representative location for each of the 34 provinces and cities. I r
 
 **Event attendance**
 
-[Workshop summary and check-in photo](../../4-eventparticipated/4.1-event1/)
+[Workshop summary and attendance photo](../../4-eventparticipated/4.1-event1/)

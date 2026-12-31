@@ -8,8 +8,8 @@ pre: " <b> 1.12. </b> "
 
 **28/12/2026 – 31/12/2026**
 
-## Ngày 31/12/2026 · Kiểm tra trước khi nộp
+## 31/12/2026 · Rà soát báo cáo tại văn phòng
 
-Ngày 31/12, mình dự kiến rà lại bản tiếng Việt, bản tiếng Anh, các minh chứng và đường dẫn Workshop trước khi nộp báo cáo cuối kỳ qua FCAJ Portal.
+Mình lên văn phòng ngày 31/12 và lịch FCAJ Portal ghi **Checked In**. Mình rà lại bản tiếng Việt, bản tiếng Anh, ảnh minh chứng và đường dẫn Workshop để chuẩn bị nộp.
 
 [Hướng dẫn nộp Workshop của FCAJ](https://hcm-rules.awsfcaj.com/instructions/workshop)

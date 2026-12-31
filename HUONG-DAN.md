@@ -7,7 +7,7 @@ Bản duyệt gồm báo cáo VI/EN, nhật ký theo ngày và minh chứng đ�
 | Mục | Trạng thái |
 |---|---|
 | Trang bìa | Có ảnh đại diện, mã số sinh viên, thông tin liên hệ, đơn vị FCAJ và vị trí Frontend Developer. |
-| Worklog | Đã xác nhận nội dung sáu buổi đã rà. Tuần 12 ghi ngày 31/12 để rà soát báo cáo trước khi nộp. |
+| Worklog | Đối chiếu lịch FCAJ Portal, gồm 9 ngày Completed và 2 ngày Checked In (19/12 và 31/12). Tuần 12 ghi buổi lên văn phòng ngày 31/12 để rà soát báo cáo trước khi nộp. |
 | Sự kiện | Hai buổi 12/12 và 19/12 ở tầng 26 Bitexco đều có ảnh check-in trong mục Sự kiện của cả hai ngôn ngữ. |
 | Blog | Cả ba bài trong AWS Study Group VN có link, ngày đăng 26/12/2026 và ảnh chụp bài gốc trong mục Blog của bản Việt và bản Anh. |
 | Tự đánh giá và góp ý | Đã hoàn thành tám tiêu chí kèm minh chứng, mức hài lòng 10/10 và góp ý về mẫu biên bản kiểm thử và ảnh Console. |
