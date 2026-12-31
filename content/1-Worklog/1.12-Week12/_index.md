@@ -8,8 +8,8 @@ pre: " <b> 1.12. </b> "
 
 **28 Dec 2026 – 31 Dec 2026**
 
-## 30 December 2026 · Booking registered
+## 31 December 2026 · Review before submission
 
-I registered for 30 December to review the final report and submit it through the FCAJ Portal. Before submitting, I plan to check the Vietnamese and English versions, the supporting evidence and the Workshop link.
+On 31 December, I plan to check both language versions, the supporting evidence and the Workshop link before submitting the final report through the FCAJ Portal.
 
 [FCAJ Workshop submission guide](https://hcm-rules.awsfcaj.com/instructions/workshop)

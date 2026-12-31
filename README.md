@@ -2,7 +2,7 @@
 
 [Báo cáo tiếng Việt](https://hoangbuu113.github.io/FCAJ-Report/vi/) · [Bản tiếng Anh](https://hoangbuu113.github.io/FCAJ-Report/en/) · [Dashboard chất lượng không khí](https://d24mmvmp0on6hb.cloudfront.net/) · [Xem video demo không tiếng trên Google Drive](https://drive.google.com/file/d/1bhYf30gYSYFySSt0-tzGt7GnEa_jGYs8/view)
 
-Bản review chứa nội dung song ngữ, nhật ký 12 tuần, ba bài viết đã đăng, hai buổi sự kiện, Workshop và phần tự đánh giá. Mã sinh viên, số điện thoại và ảnh cá nhân lưu trong hồ sơ nộp.
+Bản review gồm nội dung song ngữ, nhật ký 12 tuần, ba bài viết đã đăng, hai buổi sự kiện, Workshop và phần tự đánh giá. Trang đầu có email và số điện thoại. Mã sinh viên và ảnh cá nhân lưu trong hồ sơ nộp. [Xem lượt xuất bản trên GitHub Actions](https://github.com/hoangbuu113/FCAJ-Report/actions)
 
 | Phần | Tiếng Việt | English |
 |---|---|---|

@@ -10,6 +10,8 @@ chapter: false
 | Mục | Thông tin |
 |---|---|
 | Họ và tên | Lâm Hoàng Bửu |
+| Email | [hoangbuu1010@gmail.com](mailto:hoangbuu1010@gmail.com) |
+| Số điện thoại | [0931804593](tel:+84931804593) |
 | Trường | Greenwich University |
 | Ngành | Công nghệ thông tin |
 | Đơn vị thực tập | AWS First Cloud AI Journey (FCAJ) |
@@ -17,6 +19,7 @@ chapter: false
 | Nhóm | nice |
 | Thời gian thực tập | 14/10/2026 – 31/12/2026 |
 | GitHub | [hoangbuu113](https://github.com/hoangbuu113) |
+| Xuất bản báo cáo | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Report/actions) |
 
 ## Dự án cuối kỳ
 

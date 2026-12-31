@@ -10,6 +10,8 @@ chapter: false
 | Field | Details |
 |---|---|
 | Full name | Lâm Hoàng Bửu |
+| Email | [hoangbuu1010@gmail.com](mailto:hoangbuu1010@gmail.com) |
+| Phone | [0931804593](tel:+84931804593) |
 | University | Greenwich University |
 | Major | Information Technology |
 | Host organisation | AWS First Cloud AI Journey (FCAJ) |
@@ -17,6 +19,7 @@ chapter: false
 | Team | nice |
 | Internship period | 14 October – 31 December 2026 |
 | GitHub | [hoangbuu113](https://github.com/hoangbuu113) |
+| Report publishing | [GitHub Actions](https://github.com/hoangbuu113/FCAJ-Report/actions) |
 
 ## Final project
 
